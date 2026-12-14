@@ -27,6 +27,8 @@
 
 # Frontend and UI
 
+* [visual-explainer](./visual-explainer.md) - Create HTML diagrams, illustrated technical explanations, slide decks, and visual reviews.
+* [archify](./archify.md) - Render and validate interactive architecture, workflow, sequence, and data-flow diagrams.
 * [break-ui](./break-ui.md) - Stress-test tables, forms, and content-heavy screens with realistic data at schema limits.
 * [mobile-native](./mobile-native.md) - Review a web app on phones for safe areas, input zoom, viewport sizing, tap feedback, hover behavior, and scrolling.
 * [animation-performance](./animation-performance.md) - Diagnose dropped frames in transitions, overlays, or gameplay effects.
@@ -76,6 +78,8 @@
 
 # Workflow and discovery
 
+* [i-have-adhd](./i-have-adhd.md) - Lead with the next action, break multi-step work into short steps, and restate progress when context changes.
+* [understand](./understand.md) - Map a codebase into a searchable knowledge graph and explore its structure in a local dashboard.
 * [find-skills](./find-skills.md) - Discover and install skills from skills.sh when the user asks whether a skill exists for a task
 * [handoff](./handoff.md) - Compact the current conversation into a temp-directory handoff doc for a fresh agent or session (manual invoke)
 * [caveman](./caveman.md) - Ultra-compressed reply style to cut narration tokens while keeping technical facts exact

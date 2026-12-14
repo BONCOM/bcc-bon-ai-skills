@@ -6,12 +6,12 @@ tags: [overview, catalog]
 timestamp: 2026-09-30T00:00:00Z
 okf_bundle: boncom-ai-skills
 counts:
-  development: 60
+  development: 64
   seo: 31
   writing: 1
   superpowers: 14
   boncom: 1
-  total_unique: 107
+  total_unique: 111
   deferred: 23
 ---
 
@@ -21,12 +21,12 @@ This repository is an **Open Knowledge Format (OKF) v0.1** knowledge bundle for 
 
 | Category | Unique skills |
 |----------|---------------|
-| Development | 60 |
+| Development | 64 |
 | SEO | 31 |
 | Writing | 1 |
 | Superpowers | 14 |
 | Boncom (authored in-house) | 1 |
-| **Total unique** | **107** |
+| **Total unique** | **111** |
 | Deferred (not installed) | 23 |
 
 # How to navigate

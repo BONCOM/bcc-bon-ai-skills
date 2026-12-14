@@ -3,7 +3,7 @@ type: Overview
 title: Boncom AI Skills
 description: OKF v0.1 inventory of agent skills for Boncom, with sources, trust notes, installation instructions, and routing.
 tags: [overview, github]
-timestamp: 2026-11-20T14:45:10-07:00
+timestamp: 2026-12-13T19:42:20-07:00
 ---
 
 <div align="center">
@@ -12,14 +12,14 @@ timestamp: 2026-11-20T14:45:10-07:00
 
 **Agent skills for Boncom**, with per-skill availability for Cursor, Claude Code, Gemini CLI, Codex, and Antigravity.
 
-[![Skills](https://img.shields.io/badge/skills-107-111827?style=for-the-badge)](#skill-inventory)
-[![Repos](https://img.shields.io/badge/repos-30-2563eb?style=for-the-badge)](#source-repositories)
+[![Skills](https://img.shields.io/badge/skills-111-111827?style=for-the-badge)](#skill-inventory)
+[![Repos](https://img.shields.io/badge/repos-34-2563eb?style=for-the-badge)](#source-repositories)
 [![OKF](https://img.shields.io/badge/OKF-v0.1-059669?style=for-the-badge)](https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md)
 [![Catalog](https://img.shields.io/badge/catalog-public-6b7280?style=for-the-badge)](https://github.com/BONCOM/bcc-bon-ai-skills)
 
 **Maintained by [Rishi Ramesh](https://github.com/rrishi0309)**
 
-`Last updated: 2026-11-20 14:45:10 MST`
+`Last updated: 2026-12-13 19:42:20 MST`
 
 </div>
 
@@ -31,14 +31,14 @@ Agents get better when they load the **narrowest skill** for the job — not a p
 
 | | Count |
 |---|---:|
-| Development | 60 |
+| Development | 64 |
 | SEO | 31 |
 | Writing | 1 |
 | Superpowers | 14 |
 | Boncom (authored in-house) | 1 |
-| **Total unique** | **107** |
+| **Total unique** | **111** |
 | Deferred (reviewed, not installed) | 23 |
-| Source repositories | 30 |
+| Source repositories | 34 |
 
 ## Quick start
 
@@ -88,8 +88,17 @@ One row per upstream GitHub repo. Expand a pack below for a short summary — fu
 | [`GoogleChrome/modern-web-guidance`](https://github.com/GoogleChrome/modern-web-guidance) | 1 | 2026-11-16 | 2026-11-16 |
 | [`gamedev-skills/awesome-gamedev-agent-skills`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | 3 | 2026-11-11 | 2026-11-12 |
 | [`jakubkrehel/make-interfaces-feel-better`](https://github.com/jakubkrehel/make-interfaces-feel-better) | 1 | 2026-11-18 | 2026-11-18 |
+| [`ayghri/i-have-adhd`](https://github.com/ayghri/i-have-adhd) | 1 | 2026-10-19 | 2026-12-10 |
+| [`nicobailon/visual-explainer`](https://github.com/nicobailon/visual-explainer) | 1 | 2026-11-25 | 2026-11-25 |
+| [`tt-a1i/archify`](https://github.com/tt-a1i/archify) | 1 | 2026-12-06 | 2026-12-14 |
+| [`Egonex-AI/Understand-Anything`](https://github.com/Egonex-AI/Understand-Anything) | 1 | 2026-12-08 | 2026-12-12 |
 
 ### Skill inventory
+
+- [`i-have-adhd`](skills/development/i-have-adhd.md) from [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd).
+- [`visual-explainer`](skills/development/visual-explainer.md) from [nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer).
+- [`archify`](skills/development/archify.md) from [tt-a1i/archify](https://github.com/tt-a1i/archify).
+- [`understand`](skills/development/understand.md) from [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything).
 
 <details>
 <summary><a href="https://github.com/AgriciDaniel/claude-seo"><strong>AgriciDaniel/claude-seo</strong></a> · <strong>31</strong> skills · skills updated <code>2026-11-14</code> · repo <code>2026-11-15</code></summary>

@@ -1,5 +1,15 @@
 # Catalog Update Log
 
+## 2026-12-13
+Added four skill entries for Claude Code, Codex, Cursor, and Antigravity.
+
+* [`i-have-adhd`](/skills/development/i-have-adhd.md) from [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd/tree/658a9d0ff51e087300d864d8fa3569426337f997).
+* [`visual-explainer`](/skills/development/visual-explainer.md) from [nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer/tree/916b21212eac7ed002d00ef5dd12695099775521).
+* [`archify`](/skills/development/archify.md) from [tt-a1i/archify](https://github.com/tt-a1i/archify/tree/3383334ae2d443457af080e4f611e94c26cf12a6).
+* [`understand`](/skills/development/understand.md) from [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything/tree/0d4ee57b5a517e674684ed7a14e027924878b1c2).
+
+Verified the standalone skill files against upstream. Built the Understand Anything core and verified its skill links. The existing Caveman skill files matched upstream.
+
 ## 2026-11-22
 * **Flagged, not installed** (new upstream since the last run):
   * google/skills: `agent-platform-agent-registry` (`skills/cloud/`, `5fb62c2`, 2026-11-19: manage Agent Registry agents and MCP servers with gcloud and Kubernetes manifests), `spanner-graph-query-tuning` (`78cc952`, 2026-11-19: tune Spanner Graph GQL queries and plans), `spanner-graph-schema-best-practices` (`da00486`, 2026-11-19: Spanner Graph schemas, indexes and topologies), `spanner-relational-to-graph` (`212dcc4`, 2026-11-19: turn relational Spanner schemas into graph DDL), `google-cloud-solution-event-driven-decoupling` (`bf80eb9`, 2026-11-20: decouple services with Pub/Sub, Go reference code) and `finding-google-skills` (`plugins/health/google-health-developer/skills/`, `93a7a6e`, 2026-11-20: loads Google platform setup guidance on demand).
