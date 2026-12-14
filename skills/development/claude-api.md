@@ -41,6 +41,10 @@ Bundles documentation and examples, not an executable installer. Recommended imp
 `npx -y skills@1.5.18 add anthropics/skills --skill claude-api -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Adds a harness audit and a vision coordinate guide. Expands language-specific SDK examples for files, batches, streaming, and tool use. [Verified source at `c82f95b`](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/claude-api/SKILL.md).
+
 # Citations
 
 [1] [claude-api source](https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md)

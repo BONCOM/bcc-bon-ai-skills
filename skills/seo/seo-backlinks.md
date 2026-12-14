@@ -40,6 +40,10 @@ Shared scripts can read Moz and Bing credentials, query Common Crawl, crawl back
 `npx -y skills@1.5.18 add AgriciDaniel/claude-seo --skill seo-backlinks -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Version 2.7.1 carries forward the backlink verification workflow with conservative link and anchor reporting. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo-backlinks/SKILL.md).
+
 # Citations
 
 [1] [seo-backlinks source](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-backlinks/SKILL.md)

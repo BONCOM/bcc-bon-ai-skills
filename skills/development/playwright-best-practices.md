@@ -2,7 +2,7 @@
 type: Agent Skill
 title: playwright-best-practices
 description: "Playwright test design and maintenance are covered in depth: reliable locators, fixtures, page objects, authentication, API mocking, visual checks, CI, accessibility, security, performance, and hard-to-test browser behavior. Its reference set is broad enough to route a specific test problem without "
-resource: "https://github.com/currents-dev/playwright-best-practices-skill/blob/main/SKILL.md"
+resource: "https://github.com/currents-dev/playwright-best-practices-skill/blob/main/playwright-best-practices/SKILL.md"
 tags: [development, installed, development-quality]
 timestamp: 2026-11-08T00:00:00Z
 category: development
@@ -41,9 +41,13 @@ Bundles Markdown references and a validation workflow, not runtime scripts. Foll
 `npx -y skills@1.5.18 add currents-dev/playwright-best-practices-skill --skill playwright-best-practices -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+The installed skill matches the current nested upstream path. [Verified source at `0b75b58`](https://github.com/currents-dev/playwright-best-practices-skill/blob/0b75b5835a87de1fdd202ba965f3bc5a27738fdf/playwright-best-practices/SKILL.md).
+
 # Citations
 
-[1] [playwright-best-practices source](https://github.com/currents-dev/playwright-best-practices-skill/blob/main/SKILL.md)
+[1] [playwright-best-practices source](https://github.com/currents-dev/playwright-best-practices-skill/blob/main/playwright-best-practices/SKILL.md)
 
 # Related
 

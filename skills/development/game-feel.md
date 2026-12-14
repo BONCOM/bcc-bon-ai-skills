@@ -2,7 +2,7 @@
 type: Agent Skill
 title: game-feel
 description: "Tune interaction feedback for selecting, succeeding, failing, and finishing a game action. Set feedback intensity, preserve input responsiveness, and validate it in playtests."
-resource: "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/c6ca6c41c839b68319ffc08430b99ab768debc32/skills/disciplines/game-feel/SKILL.md"
+resource: "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/88cd631ecabee53d1a5d0bdb3e05bfab095249a8/skills/disciplines/game-feel/SKILL.md"
 tags: [development, installed, game-ux]
 timestamp: 2026-11-20T14:45:10-07:00
 category: development
@@ -34,7 +34,11 @@ npx -y skills@1.5.18 add gamedev-skills/awesome-gamedev-agent-skills --skill gam
 ln -s ~/.claude/skills/game-feel ~/.gemini/config/skills/game-feel  # First install on Antigravity
 ```
 
+# Upstream revision
+
+Updates Cinemachine and PhantomCamera guidance. [Verified source at `88cd631`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/88cd631ecabee53d1a5d0bdb3e05bfab095249a8/skills/disciplines/game-feel/SKILL.md).
+
 # Sources
 
-- [Upstream SKILL.md](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/c6ca6c41c839b68319ffc08430b99ab768debc32/skills/disciplines/game-feel/SKILL.md)
+- [Upstream SKILL.md](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/88cd631ecabee53d1a5d0bdb3e05bfab095249a8/skills/disciplines/game-feel/SKILL.md)
 - [Routing playbook](/playbooks/agent-selection.md)

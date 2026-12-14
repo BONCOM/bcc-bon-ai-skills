@@ -40,6 +40,10 @@ Fetches competitor pages and may use live search evidence; generated pricing and
 `npx -y skills@1.5.18 add AgriciDaniel/claude-seo --skill seo-competitor-pages -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Version 2.7.1 includes the competitor-page templates and comparison guidance. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo-competitor-pages/SKILL.md).
+
 # Citations
 
 [1] [seo-competitor-pages source](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-competitor-pages/SKILL.md)

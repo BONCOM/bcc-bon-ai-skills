@@ -37,8 +37,12 @@ Requires `PROFOUND_API_KEY` and the Profound extension. Calls a paid external AP
 # Install / update
 
 ```text
-`npx -y skills@1.5.18 add AgriciDaniel/claude-seo --skill seo-profound -g -a claude-code -y --copy`
+npx -y skills@1.5.18 add https://github.com/AgriciDaniel/claude-seo/tree/main/extensions/profound/skills/seo-profound --skill seo-profound -g -a claude-code -y --copy
 ```
+
+# Upstream revision
+
+Version 2.7.1 documents a bundled API helper that reads its own credential and restricts requests to the vendor host. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/extensions/profound/skills/seo-profound/SKILL.md).
 
 # Citations
 

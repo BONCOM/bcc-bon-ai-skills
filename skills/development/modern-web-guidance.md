@@ -1,8 +1,8 @@
 ---
 type: Agent Skill
 title: modern-web-guidance
-description: "Look up browser support and fallbacks for responsive layouts, dialogs, forms, CSS motion, typography, and other native web features."
-resource: "https://github.com/GoogleChrome/modern-web-guidance/blob/64a6d708f5a43f2cd3fde5d4d7db3905ba1bdf65/skills/modern-web-guidance/SKILL.md"
+description: "Look up browser support and fallbacks for responsive layouts, forms, typography, and native components such as tooltips and skeletons."
+resource: "https://github.com/GoogleChrome/modern-web-guidance/blob/583b65a74d801452949eee62242c1e432b804b1e/skills/modern-web-guidance/SKILL.md"
 tags: [development, installed, frontend-and-ui]
 timestamp: 2026-11-20T14:45:10-07:00
 category: development
@@ -13,7 +13,7 @@ available_in: Claude Code, Gemini CLI, Codex, and Antigravity
 
 # When to use
 
-Look up browser support and fallbacks for responsive layouts, dialogs, forms, CSS motion, typography, and other native web features.
+Look up browser support and fallbacks for responsive layouts, forms, typography, and native components such as tooltips and skeletons.
 
 # Installed at
 
@@ -34,7 +34,11 @@ npx -y skills@1.5.18 add GoogleChrome/modern-web-guidance --skill modern-web-gui
 ln -s ~/.claude/skills/modern-web-guidance ~/.gemini/config/skills/modern-web-guidance  # First install on Antigravity
 ```
 
+# Upstream revision
+
+Version 1.0.4 adds skeleton UI guidance and moves tooltip guidance into its own component reference. It updates native browser feature support and fallbacks. [Verified source at `583b65a`](https://github.com/GoogleChrome/modern-web-guidance/blob/583b65a74d801452949eee62242c1e432b804b1e/skills/modern-web-guidance/SKILL.md).
+
 # Sources
 
-- [Upstream SKILL.md](https://github.com/GoogleChrome/modern-web-guidance/blob/64a6d708f5a43f2cd3fde5d4d7db3905ba1bdf65/skills/modern-web-guidance/SKILL.md)
+- [Upstream SKILL.md](https://github.com/GoogleChrome/modern-web-guidance/blob/583b65a74d801452949eee62242c1e432b804b1e/skills/modern-web-guidance/SKILL.md)
 - [Routing playbook](/playbooks/agent-selection.md)

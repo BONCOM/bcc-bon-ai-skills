@@ -40,6 +40,10 @@ Crawls public URLs, headers, robots files, sitemaps, and rendered pages through 
 `npx -y skills@1.5.18 add AgriciDaniel/claude-seo --skill seo-technical -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Adds challenge-response handling and an origin-scoped, raw HTTP access-header workflow for staging sites. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo-technical/SKILL.md).
+
 # Citations
 
 [1] [seo-technical source](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-technical/SKILL.md)

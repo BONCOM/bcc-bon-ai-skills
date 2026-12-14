@@ -40,6 +40,10 @@ Uses shared scripts and live SERP data to compare result overlap, then writes pl
 `npx -y skills@1.5.18 add AgriciDaniel/claude-seo --skill seo-cluster -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Computes reproducible URL overlap from saved organic results and marks pairs with insufficient evidence. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo-cluster/SKILL.md).
+
 # Citations
 
 [1] [seo-cluster source](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-cluster/SKILL.md)

@@ -34,7 +34,7 @@
       "Antigravity"
     ],
     "path": "skills/development/animation-performance.md",
-    "resource": "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/animation-performance/SKILL.md"
+    "resource": "https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/animation-performance/SKILL.md"
   },
   {
     "name": "api-and-interface-design",
@@ -112,7 +112,7 @@
       "Antigravity"
     ],
     "path": "skills/development/break-ui.md",
-    "resource": "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/break-ui/SKILL.md"
+    "resource": "https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/break-ui/SKILL.md"
   },
   {
     "name": "caveman",
@@ -317,7 +317,7 @@
       "Antigravity"
     ],
     "path": "skills/development/game-feel.md",
-    "resource": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/c6ca6c41c839b68319ffc08430b99ab768debc32/skills/disciplines/game-feel/SKILL.md"
+    "resource": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/88cd631ecabee53d1a5d0bdb3e05bfab095249a8/skills/disciplines/game-feel/SKILL.md"
   },
   {
     "name": "game-ui-ux",
@@ -330,7 +330,7 @@
       "Antigravity"
     ],
     "path": "skills/development/game-ui-ux.md",
-    "resource": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/c6ca6c41c839b68319ffc08430b99ab768debc32/skills/disciplines/game-ui-ux/SKILL.md"
+    "resource": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/88cd631ecabee53d1a5d0bdb3e05bfab095249a8/skills/disciplines/game-ui-ux/SKILL.md"
   },
   {
     "name": "gcloud",
@@ -369,7 +369,7 @@
       "Antigravity"
     ],
     "path": "skills/development/gh.md",
-    "resource": "https://github.com/paulnsorensen/skillz-that-grillz/blob/main/skills/gh/SKILL.md"
+    "resource": "https://github.com/paulnsorensen/skillz-that-grillz/blob/02dcf3613f9871a8a4cb3f4ff3c466ff79e0b5f4/skills/gh/SKILL.md"
   },
   {
     "name": "google-analytics-data-api-basics",
@@ -499,12 +499,12 @@
       "Antigravity"
     ],
     "path": "skills/development/mobile-native.md",
-    "resource": "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/mobile-native/SKILL.md"
+    "resource": "https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/mobile-native/SKILL.md"
   },
   {
     "name": "modern-web-guidance",
     "category": "development",
-    "description": "Look up browser support and fallbacks for responsive layouts, dialogs, forms, CSS motion, typography, and other native web features.",
+    "description": "Look up browser support and fallbacks for responsive layouts, forms, typography, and native components such as tooltips and skeletons.",
     "available_in": [
       "Claude Code",
       "Gemini CLI",
@@ -512,7 +512,7 @@
       "Antigravity"
     ],
     "path": "skills/development/modern-web-guidance.md",
-    "resource": "https://github.com/GoogleChrome/modern-web-guidance/blob/64a6d708f5a43f2cd3fde5d4d7db3905ba1bdf65/skills/modern-web-guidance/SKILL.md"
+    "resource": "https://github.com/GoogleChrome/modern-web-guidance/blob/583b65a74d801452949eee62242c1e432b804b1e/skills/modern-web-guidance/SKILL.md"
   },
   {
     "name": "node",
@@ -590,7 +590,7 @@
       "Antigravity"
     ],
     "path": "skills/development/playwright-best-practices.md",
-    "resource": "https://github.com/currents-dev/playwright-best-practices-skill/blob/main/SKILL.md"
+    "resource": "https://github.com/currents-dev/playwright-best-practices-skill/blob/main/playwright-best-practices/SKILL.md"
   },
   {
     "name": "playwright-cli",
@@ -1396,7 +1396,7 @@
   {
     "name": "humanizer",
     "category": "writing",
-    "description": "Remove signs of AI-generated writing from text. Use when editing or reviewing text to make it sound more natural and human-written (humanizer v3.0.0).",
+    "description": "Rewrite prose in the author’s voice while preserving claims, quotations, details, and uncertainty.",
     "available_in": [
       "Cursor",
       "Claude Code",

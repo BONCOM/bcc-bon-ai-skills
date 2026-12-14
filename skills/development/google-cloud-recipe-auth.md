@@ -41,6 +41,10 @@ Instruction-only with no credential reader. Its documented `gcloud auth` and ADC
 `npx -y skills@1.5.18 add google/skills --skill google-cloud-recipe-auth -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Adds Google publisher metadata and refreshes the skill version. [Verified source at `72f5522`](https://github.com/google/skills/blob/72f55229d7eab28c4b0cfdee983396e6e9e0bc0d/skills/cloud/google-cloud-recipe-auth/SKILL.md).
+
 # Citations
 
 [1] [google-cloud-recipe-auth source](https://github.com/google/skills/blob/main/skills/cloud/google-cloud-recipe-auth/SKILL.md)

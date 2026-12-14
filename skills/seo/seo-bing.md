@@ -37,8 +37,12 @@ Requires `BING_WEBMASTER_API_KEY`; URL submission also needs a published `INDEXN
 # Install / update
 
 ```text
-`npx -y skills@1.5.18 add AgriciDaniel/claude-seo --skill seo-bing -g -a claude-code -y --copy`
+npx -y skills@1.5.18 add https://github.com/AgriciDaniel/claude-seo/tree/main/extensions/bing-webmaster/skills/seo-bing --skill seo-bing -g -a claude-code -y --copy
 ```
+
+# Upstream revision
+
+Version 2.7.1 documents profile-based Bing Webmaster Tools configuration and environment overrides. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/extensions/bing-webmaster/skills/seo-bing/SKILL.md).
 
 # Citations
 

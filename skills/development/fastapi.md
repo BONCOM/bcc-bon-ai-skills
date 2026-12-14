@@ -41,6 +41,10 @@ Instruction and reference files only; no bundled executable scripts. Examples ru
 `npx -y skills@1.5.18 add fastapi/fastapi --skill fastapi -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Documents context-manager dependencies and updates dependency and path-operation examples. [Verified source at `a11076c`](https://github.com/fastapi/fastapi/blob/a11076c7e22a1d756f3641e7e4a8d8b4b886b229/fastapi/.agents/skills/fastapi/SKILL.md).
+
 # Citations
 
 [1] [fastapi source](https://github.com/fastapi/fastapi/blob/master/fastapi/.agents/skills/fastapi/SKILL.md)

@@ -40,6 +40,10 @@ Base checks fetch product pages and validate markup. Shopping, Amazon, pricing, 
 `npx -y skills@1.5.18 add AgriciDaniel/claude-seo --skill seo-ecommerce -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Adds a product comparison matrix built from existing specifications and product markup, and documents how crawler gating affects schema scores. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo-ecommerce/SKILL.md).
+
 # Citations
 
 [1] [seo-ecommerce source](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-ecommerce/SKILL.md)

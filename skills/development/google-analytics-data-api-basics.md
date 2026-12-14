@@ -41,6 +41,10 @@ Instruction-only; examples use authenticated `gcloud` and the Google Analytics D
 `npx -y skills@1.5.18 add google/skills --skill google-analytics-data-api-basics -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Adds Google publisher metadata and refreshes the Analytics Data API skill version. [Verified source at `72f5522`](https://github.com/google/skills/blob/72f55229d7eab28c4b0cfdee983396e6e9e0bc0d/skills/analytics/google-analytics-data-api-basics/SKILL.md).
+
 # Citations
 
 [1] [google-analytics-data-api-basics source](https://github.com/google/skills/blob/main/skills/analytics/google-analytics-data-api-basics/SKILL.md)

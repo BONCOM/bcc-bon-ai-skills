@@ -2,4 +2,4 @@
 
 # Installed writing skills
 
-* [humanizer](./humanizer.md) - Remove signs of AI-generated writing (v2.8.2). Use when editing text to sound more natural and human-written.
+* [humanizer](./humanizer.md) - Rewrite prose in the author’s voice while preserving meaning. Version 5.0.0 returns the finished rewrite by default.

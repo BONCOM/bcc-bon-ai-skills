@@ -40,6 +40,10 @@ Fetches target pages and writes baseline and history state through shared script
 `npx -y skills@1.5.18 add AgriciDaniel/claude-seo --skill seo-drift -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Version 2.7.1 keeps independent JSON-LD order changes from generating drift findings. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo-drift/SKILL.md).
+
 # Citations
 
 [1] [seo-drift source](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-drift/SKILL.md)

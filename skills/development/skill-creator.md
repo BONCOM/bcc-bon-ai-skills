@@ -19,7 +19,7 @@ Skill authoring and evaluation in Claude Code are the purpose of this plugin. It
 
 # Installed at
 
-- `/Users/rramesh/.claude/plugins/cache/claude-plugins-official/skill-creator/61414f8881f6/skills/skill-creator/SKILL.md`
+- `~/.claude/plugins/cache/claude-plugins-official/skill-creator/<version>/skills/skill-creator/SKILL.md`
 
 # Availability
 
@@ -38,6 +38,10 @@ Bundles eight Python scripts, three evaluator-agent prompts, an HTML review UI, 
 ```text
 `claude plugin install skill-creator@claude-plugins-official --scope user`
 ```
+
+# Upstream revision
+
+The installed package and manifest match the official marketplace source. [Verified source at `c976f69`](https://github.com/anthropics/claude-plugins-official/tree/c976f697a0dd0ea98e9836908c6954f490674239/plugins/skill-creator).
 
 # Citations
 

@@ -41,6 +41,10 @@ Declares Bash access for `playwright-cli`, `npx`, and `npm`. Commands can browse
 `npx -y skills@1.5.18 add microsoft/playwright-cli --skill playwright-cli -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Updates browser-profile and CDP attachment, request interception, and screenshot and recording examples. [Verified source at `9d4d8e9`](https://github.com/microsoft/playwright-cli/blob/9d4d8e9a9070b2cb3438e64477b2f2674f52bce0/skills/playwright-cli/SKILL.md).
+
 # Citations
 
 [1] [playwright-cli source](https://github.com/microsoft/playwright-cli/blob/main/skills/playwright-cli/SKILL.md)

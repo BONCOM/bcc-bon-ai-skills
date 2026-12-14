@@ -41,6 +41,10 @@ Instruction and reference Markdown only; requires Google Cloud credentials and A
 `npx -y skills@1.5.18 add google/skills --skill gemini-api -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Updates Gemini Enterprise Agent Platform references and expands the Gemini Omni and Live API guidance. [Verified source at `72f5522`](https://github.com/google/skills/blob/72f55229d7eab28c4b0cfdee983396e6e9e0bc0d/skills/cloud/gemini-api/SKILL.md).
+
 # Citations
 
 [1] [gemini-api source](https://github.com/google/skills/blob/main/skills/cloud/gemini-api/SKILL.md)

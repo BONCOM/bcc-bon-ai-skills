@@ -40,6 +40,10 @@ Fetches all language variants needed to validate bidirectional relationships and
 `npx -y skills@1.5.18 add AgriciDaniel/claude-seo --skill seo-hreflang -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Version 2.7.1 includes the international SEO validation reference. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo-hreflang/SKILL.md).
+
 # Citations
 
 [1] [seo-hreflang source](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-hreflang/SKILL.md)

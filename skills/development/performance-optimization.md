@@ -41,6 +41,10 @@ Instruction-only; no bundled executable scripts. Examples refer to Lighthouse, C
 `npx -y skills@1.5.18 add addyosmani/agent-skills --skill performance-optimization -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Clarifies that the workflow also applies to slow code pasted into a conversation. [Verified source at `57d90c8`](https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/performance-optimization/SKILL.md).
+
 # Citations
 
 [1] [performance-optimization source](https://github.com/addyosmani/agent-skills/blob/main/skills/performance-optimization/SKILL.md)

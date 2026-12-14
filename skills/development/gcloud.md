@@ -41,6 +41,10 @@ Instruction-only, but later use operates the authenticated Google Cloud CLI agai
 `npx -y skills@1.5.18 add google/skills --skill gcloud -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Adds Google publisher metadata and refreshes the skill version. [Verified source at `72f5522`](https://github.com/google/skills/blob/72f55229d7eab28c4b0cfdee983396e6e9e0bc0d/skills/cloud/gcloud/SKILL.md).
+
 # Citations
 
 [1] [gcloud source](https://github.com/google/skills/blob/main/skills/cloud/gcloud/SKILL.md)

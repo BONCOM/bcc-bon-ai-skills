@@ -40,6 +40,10 @@ Fetches and crawls the target site with shared Python scripts and may dispatch u
 `npx -y skills@1.5.18 add AgriciDaniel/claude-seo --skill seo-audit -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Slows or stops parallel requests after bot challenges, treats gated schema as unverified, and separates missing image alt text by image purpose. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo-audit/SKILL.md).
+
 # Citations
 
 [1] [seo-audit source](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-audit/SKILL.md)

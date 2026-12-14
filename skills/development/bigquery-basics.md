@@ -41,6 +41,10 @@ Instruction and Markdown references only (CLI, clients, MCP, Terraform, IAM, Cha
 `npx -y skills@1.5.18 add google/skills --skill bigquery-basics -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Adds publisher metadata and updates Google Cloud documentation links across the BigQuery references. [Verified source at `72f5522`](https://github.com/google/skills/blob/72f55229d7eab28c4b0cfdee983396e6e9e0bc0d/skills/cloud/bigquery-basics/SKILL.md).
+
 # Citations
 
 [1] [bigquery-basics source](https://github.com/google/skills/blob/main/skills/cloud/bigquery-basics/SKILL.md)

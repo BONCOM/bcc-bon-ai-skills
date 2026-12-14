@@ -41,6 +41,10 @@ Instruction-only with reference indexes and an output template. Later use can qu
 `npx -y skills@1.5.18 add google/skills --skill google-cloud-solution-architecture -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Refreshes the architecture, best-practice, and decision-guide indexes and adds Google publisher metadata. [Verified source at `72f5522`](https://github.com/google/skills/blob/72f55229d7eab28c4b0cfdee983396e6e9e0bc0d/skills/cloud/google-cloud-solution-architecture/SKILL.md).
+
 # Citations
 
 [1] [google-cloud-solution-architecture source](https://github.com/google/skills/blob/main/skills/cloud/google-cloud-solution-architecture/SKILL.md)

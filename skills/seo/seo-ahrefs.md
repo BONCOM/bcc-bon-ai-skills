@@ -37,8 +37,12 @@ Requires Node 18+, an Ahrefs API token, and the official `@ahrefs/mcp` server in
 # Install / update
 
 ```text
-`npx -y skills@1.5.18 add AgriciDaniel/claude-seo --skill seo-ahrefs -g -a claude-code -y --copy`
+npx -y skills@1.5.18 add https://github.com/AgriciDaniel/claude-seo/tree/main/extensions/ahrefs/skills/seo-ahrefs --skill seo-ahrefs -g -a claude-code -y --copy
 ```
+
+# Upstream revision
+
+Version 2.7.1 raises the required Node.js version to 22 for the Ahrefs MCP server. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/extensions/ahrefs/skills/seo-ahrefs/SKILL.md).
 
 # Citations
 

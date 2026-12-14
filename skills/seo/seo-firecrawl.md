@@ -37,8 +37,12 @@ Requires the Firecrawl extension, MCP server, and service credentials. Calls an 
 # Install / update
 
 ```text
-`npx -y skills@1.5.18 add AgriciDaniel/claude-seo --skill seo-firecrawl -g -a claude-code -y --copy`
+npx -y skills@1.5.18 add https://github.com/AgriciDaniel/claude-seo/tree/main/extensions/firecrawl/skills/seo-firecrawl --skill seo-firecrawl -g -a claude-code -y --copy
 ```
+
+# Upstream revision
+
+Updates the extension metadata to version 2.7.1. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/extensions/firecrawl/skills/seo-firecrawl/SKILL.md).
 
 # Citations
 

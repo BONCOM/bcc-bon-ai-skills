@@ -40,6 +40,10 @@ Fetches the requested URL and its linked assets, then runs local parsing and sco
 `npx -y skills@1.5.18 add AgriciDaniel/claude-seo --skill seo-page -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Updates heading and image checks and documents raw HTTP access for staging sites using a supplied header. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo-page/SKILL.md).
+
 # Citations
 
 [1] [seo-page source](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-page/SKILL.md)

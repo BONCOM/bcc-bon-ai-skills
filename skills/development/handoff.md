@@ -46,6 +46,10 @@ npx -y skills@1.5.18 add mattpocock/skills --skill handoff -g -a claude-code -y 
 - Routing: [/playbooks/agent-selection.md](/playbooks/agent-selection.md)
 - Category index: [/skills/development/index.md](/skills/development/index.md)
 
+# Upstream revision
+
+Dates handoffs and asks the next session to verify claims that may have become stale. [Verified source at `dc4eb4d`](https://github.com/mattpocock/skills/blob/dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf/skills/productivity/handoff/SKILL.md).
+
 # Citations
 
 [1] [handoff source](https://github.com/mattpocock/skills/blob/main/skills/productivity/handoff/SKILL.md)

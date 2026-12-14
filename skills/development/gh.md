@@ -2,7 +2,7 @@
 type: Agent Skill
 title: gh
 description: "GitHub operations via the gh CLI — PR inspection/review/merge, issues, CI checks, releases, workflow runs, code search, repo and label management. Does not commit, stage, push, or create PRs (retired the bundled commit and pr-stack skills)."
-resource: "https://github.com/paulnsorensen/skillz-that-grillz/blob/main/skills/gh/SKILL.md"
+resource: "https://github.com/paulnsorensen/skillz-that-grillz/blob/02dcf3613f9871a8a4cb3f4ff3c466ff79e0b5f4/skills/gh/SKILL.md"
 tags: [development, installed, github]
 timestamp: 2026-07-21T00:00:00Z
 category: development
@@ -39,9 +39,7 @@ Instruction plus `references/` (jq recipes, troubleshooting, automation, extras)
 
 # Install / update
 
-```text
-npx -y skills@1.5.18 add paulnsorensen/skillz-that-grillz --skill gh -g -a claude-code -y --copy
-```
+The catalog keeps the historical copy. [Last upstream snapshot](https://github.com/paulnsorensen/skillz-that-grillz/blob/02dcf3613f9871a8a4cb3f4ff3c466ff79e0b5f4/skills/gh/SKILL.md). [Retirement commit](https://github.com/paulnsorensen/skillz-that-grillz/commit/b068dacbae5b8afd8c3abe2f531adc5193a99e25).
 
 # Related
 
@@ -51,4 +49,4 @@ npx -y skills@1.5.18 add paulnsorensen/skillz-that-grillz --skill gh -g -a claud
 
 # Citations
 
-[1] [gh skill source](https://github.com/paulnsorensen/skillz-that-grillz/blob/main/skills/gh/SKILL.md)
+[1] [gh skill source](https://github.com/paulnsorensen/skillz-that-grillz/blob/02dcf3613f9871a8a4cb3f4ff3c466ff79e0b5f4/skills/gh/SKILL.md)

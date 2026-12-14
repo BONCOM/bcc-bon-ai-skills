@@ -40,6 +40,10 @@ Fetches the business site and public citation or review evidence. API-based map 
 `npx -y skills@1.5.18 add AgriciDaniel/claude-seo --skill seo-local -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Adds a jurisdiction check before recommending review or aggregate-rating markup. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo-local/SKILL.md).
+
 # Citations
 
 [1] [seo-local source](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-local/SKILL.md)

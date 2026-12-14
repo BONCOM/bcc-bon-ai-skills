@@ -1,5 +1,11 @@
 # Superpowers skills
 
+# Marketplace versions
+
+- Claude Code distributes [Superpowers 7.0.2](https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7) through the [official marketplace](https://github.com/anthropics/claude-plugins-official/blob/c976f697a0dd0ea98e9836908c6954f490674239/.claude-plugin/marketplace.json).
+- Cursor distributes [Superpowers 6.1.1](https://github.com/obra/superpowers/tree/d884ae04edebef577e82ff7c4e143debd0bbec99) through [Cursor Marketplace](https://cursor.com/marketplace/superpowers).
+- Upstream [7.1.0](https://github.com/obra/superpowers/releases/tag/v7.1.0) reduces unnecessary brainstorming questions, adds a simpler path for small fixes, and tightens worktree cleanup. Both marketplaces still serve their respective pins as of 2026-12-13.
+
 # Installed Superpowers skills
 
 * [brainstorming](./brainstorming.md) - Creative implementation and behavior changes start with this workflow. It draws out what the user wants with open questions, plays each part back, sizes the wor

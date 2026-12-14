@@ -40,6 +40,10 @@ Free checks call Overpass and Geoapify; advanced tiers use paid DataForSEO MCP a
 `npx -y skills@1.5.18 add AgriciDaniel/claude-seo --skill seo-maps -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Adds a jurisdiction check to local references and aligns geo-grid zoom with spacing between sample points. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo-maps/SKILL.md).
+
 # Citations
 
 [1] [seo-maps source](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-maps/SKILL.md)

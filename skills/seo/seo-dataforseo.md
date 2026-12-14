@@ -40,6 +40,10 @@ Requires the DataForSEO extension, MCP server, and paid credentials. Its 79+ too
 `npx -y skills@1.5.18 add AgriciDaniel/claude-seo --skill seo-dataforseo -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Updates the cost tiers to match v3 API paths and the number of submitted items. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo-dataforseo/SKILL.md).
+
 # Citations
 
 [1] [seo-dataforseo source](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-dataforseo/SKILL.md)

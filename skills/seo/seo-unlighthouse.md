@@ -37,8 +37,12 @@ Requires Node 18+ and `unlighthouse-cli`; the shared wrapper performs URL safety
 # Install / update
 
 ```text
-`npx -y skills@1.5.18 add AgriciDaniel/claude-seo --skill seo-unlighthouse -g -a claude-code -y --copy`
+npx -y skills@1.5.18 add https://github.com/AgriciDaniel/claude-seo/tree/main/extensions/unlighthouse/skills/seo-unlighthouse --skill seo-unlighthouse -g -a claude-code -y --copy
 ```
+
+# Upstream revision
+
+Version 2.7.1 raises the required Node.js version to 22. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/extensions/unlighthouse/skills/seo-unlighthouse/SKILL.md).
 
 # Citations
 

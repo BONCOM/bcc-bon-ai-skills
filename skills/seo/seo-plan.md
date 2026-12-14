@@ -40,6 +40,10 @@ Fetches the current site and competitor evidence when URLs are supplied and writ
 `npx -y skills@1.5.18 add AgriciDaniel/claude-seo --skill seo-plan -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Updates publisher, local-service, and ecommerce plan templates to follow Google’s pagination guidance. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo-plan/SKILL.md).
+
 # Citations
 
 [1] [seo-plan source](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-plan/SKILL.md)

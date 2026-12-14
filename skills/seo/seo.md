@@ -32,13 +32,17 @@ MIT
 
 # Trust notes
 
-Orchestrates shared Python scripts, local crawling, optional external APIs and MCP servers, and specialist subagents. The installed package contains a Python virtual environment; its two Playwright skill stubs are excluded from discovery and counting. v2.6.2 (`02c19b9`, 2026-11-14) routes to three extension mirrors (`seo-bing`, `seo-shopify`, `seo-posthog`; 28 sub-skills, 20 agents) and passes an explicit `--limit` to `seo_updates.py` so older algorithm updates are not cut off. `seo-shopify` and `seo-posthog` are not installed here.
+The standalone skill folder contains instructions and references. Workflows that call helper scripts require the corresponding Claude SEO runtime, and vendor workflows require the relevant extension and credentials. Use only staging access headers supplied for the target site. Requests carrying those headers use raw HTTP and strip them on cross-origin redirects.
 
 # Install / update
 
 ```text
 `npx -y skills@1.5.18 add AgriciDaniel/claude-seo --skill seo -g -a claude-code -y --copy`
 ```
+
+# Upstream revision
+
+Adds guidance on origin-scoped staging access headers, WAF-limited audits, local schema and geo-grid references, and routing to the upstream publishing skill. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo/SKILL.md).
 
 # Citations
 

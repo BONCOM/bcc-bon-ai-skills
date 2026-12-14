@@ -37,8 +37,12 @@ Requires `SERANKING_API_KEY` and the SE Ranking extension. Live REST calls send 
 # Install / update
 
 ```text
-`npx -y skills@1.5.18 add AgriciDaniel/claude-seo --skill seo-seranking -g -a claude-code -y --copy`
+npx -y skills@1.5.18 add https://github.com/AgriciDaniel/claude-seo/tree/main/extensions/seranking/skills/seo-seranking --skill seo-seranking -g -a claude-code -y --copy
 ```
+
+# Upstream revision
+
+Version 2.7.1 documents a bundled API helper that reads its own credential and restricts requests to the vendor host. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/extensions/seranking/skills/seo-seranking/SKILL.md).
 
 # Citations
 

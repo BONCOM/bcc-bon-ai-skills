@@ -41,6 +41,10 @@ Instruction and reference files invoke `npx firebase-tools@latest`; authenticate
 `npx -y skills@1.5.18 add firebase/agent-skills --skill firebase-firestore -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Adds guidance for finding Firebase documentation through `llms.txt` and Markdown pages. [Verified source at `2b37ae2`](https://github.com/firebase/agent-skills/blob/2b37ae267308d9d608b61ee04de775442c6e6560/skills/firebase-firestore/SKILL.md).
+
 # Citations
 
 [1] [firebase-firestore source](https://github.com/firebase/agent-skills/blob/main/skills/firebase-firestore/SKILL.md)

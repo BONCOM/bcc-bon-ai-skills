@@ -41,6 +41,10 @@ Instruction-only; no bundled executable scripts. Its examples mention package-ma
 `npx -y skills@1.5.18 add addyosmani/agent-skills --skill security-and-hardening -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Marks the SSRF URL precheck example as incomplete and clarifies when outbound controls are required. [Verified source at `57d90c8`](https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/security-and-hardening/SKILL.md).
+
 # Citations
 
 [1] [security-and-hardening source](https://github.com/addyosmani/agent-skills/blob/main/skills/security-and-hardening/SKILL.md)

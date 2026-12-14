@@ -41,6 +41,10 @@ Instruction-only with Markdown rules and metadata; no bundled executable scripts
 `npx -y skills@1.5.18 add vercel-labs/agent-skills --skill vercel-composition-patterns -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Moves the long-form reference from `AGENTS.md` to `REFERENCE.md` for on-demand loading. [Verified source at `18e8440`](https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/composition-patterns/SKILL.md).
+
 # Citations
 
 [1] [vercel-composition-patterns source](https://github.com/vercel-labs/agent-skills/blob/main/skills/composition-patterns/SKILL.md)

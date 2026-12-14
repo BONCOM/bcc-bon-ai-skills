@@ -40,6 +40,10 @@ Fetches the target page and needs live Google SERP evidence, either through avai
 `npx -y skills@1.5.18 add AgriciDaniel/claude-seo --skill seo-sxo -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Version 2.7.1 includes the search-experience review and intent-routing guidance. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo-sxo/SKILL.md).
+
 # Citations
 
 [1] [seo-sxo source](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-sxo/SKILL.md)

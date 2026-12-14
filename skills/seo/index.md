@@ -2,7 +2,7 @@
 
 # Installed SEO skills
 
-* [seo](./seo.md) - Start here when an SEO request spans several disciplines or the right specialist is unclear. The skill detects the business type, routes work to installed speci
+* [seo](./seo.md) - Start here for a cross-discipline SEO request and route work to the relevant specialists. Workflows that call shared scripts require the Claude SEO runtime.
 * [seo-ahrefs](./seo-ahrefs.md) - Ahrefs domain metrics, referring domains, backlinks, anchors, organic keywords, and Content Explorer results are the scope of this extension. It pairs paid Ahre
 * [seo-audit](./seo-audit.md) - A full-site health check belongs here rather than in the single-page skill. The audit crawls up to 500 pages, detects the business type, selects always-on and c
 * [seo-backlinks](./seo-backlinks.md) - Referring-domain analysis, anchor distribution, toxic-link review, link gaps, new or lost links, and disavow evidence are handled here. The skill merges Common 

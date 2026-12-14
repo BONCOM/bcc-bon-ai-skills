@@ -41,6 +41,10 @@ Instruction-only; commands use authenticated `gcloud`, enable APIs, build images
 `npx -y skills@1.5.18 add google/skills --skill cloud-run-basics -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Expands the guidance on instance lifecycle, outbound IP isolation, Direct VPC ingress, sidecars, and client libraries. [Verified source at `72f5522`](https://github.com/google/skills/blob/72f55229d7eab28c4b0cfdee983396e6e9e0bc0d/skills/cloud/cloud-run-basics/SKILL.md).
+
 # Citations
 
 [1] [cloud-run-basics source](https://github.com/google/skills/blob/main/skills/cloud/cloud-run-basics/SKILL.md)

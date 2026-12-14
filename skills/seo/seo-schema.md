@@ -40,6 +40,10 @@ Fetches page source and may consult mutable Schema.org and Google rich-result do
 `npx -y skills@1.5.18 add AgriciDaniel/claude-seo --skill seo-schema -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Adds a jurisdiction check before recommending review markup and clarifies how to report markup hidden by crawler gating. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo-schema/SKILL.md).
+
 # Citations
 
 [1] [seo-schema source](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-schema/SKILL.md)

@@ -40,6 +40,10 @@ Fetches sitemap files and sampled URLs and may crawl the site for comparison. Ge
 `npx -y skills@1.5.18 add AgriciDaniel/claude-seo --skill seo-sitemap -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Version 2.7.1 clarifies sitemap coverage and page URL totals. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo-sitemap/SKILL.md).
+
 # Citations
 
 [1] [seo-sitemap source](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-sitemap/SKILL.md)

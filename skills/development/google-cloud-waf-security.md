@@ -41,6 +41,10 @@ Advisory instruction content with official documentation URLs; no bundled script
 `npx -y skills@1.5.18 add google/skills --skill google-cloud-waf-security -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Adds Google publisher metadata and refreshes the skill version. [Verified source at `72f5522`](https://github.com/google/skills/blob/72f55229d7eab28c4b0cfdee983396e6e9e0bc0d/skills/cloud/google-cloud-waf-security/SKILL.md).
+
 # Citations
 
 [1] [google-cloud-waf-security source](https://github.com/google/skills/blob/main/skills/cloud/google-cloud-waf-security/SKILL.md)

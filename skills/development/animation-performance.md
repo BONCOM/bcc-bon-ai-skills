@@ -2,7 +2,7 @@
 type: Agent Skill
 title: animation-performance
 description: "Diagnose dropped frames in transitions, overlays, or gameplay effects. Measure paint, compositing, and main-thread work with a recording before changing motion."
-resource: "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/animation-performance/SKILL.md"
+resource: "https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/animation-performance/SKILL.md"
 tags: [development, installed, frontend-and-ui]
 timestamp: 2026-11-20T14:45:10-07:00
 category: development
@@ -34,7 +34,11 @@ npx -y skills@1.5.18 add emilkowalski/skills --skill animation-performance -g -a
 ln -s ~/.claude/skills/animation-performance ~/.gemini/config/skills/animation-performance  # First install on Antigravity
 ```
 
+# Upstream revision
+
+Adds a link to the skill’s companion page on aiforui.dev. [Verified source at `8660ace`](https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/animation-performance/SKILL.md).
+
 # Sources
 
-- [Upstream SKILL.md](https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/animation-performance/SKILL.md)
+- [Upstream SKILL.md](https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/animation-performance/SKILL.md)
 - [Routing playbook](/playbooks/agent-selection.md)
