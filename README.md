@@ -3,7 +3,7 @@ type: Overview
 title: Boncom AI Skills
 description: OKF v0.1 inventory of agent skills for Boncom, with sources, trust notes, installation instructions, and routing.
 tags: [overview, github]
-timestamp: 2026-12-13T19:42:20-07:00
+timestamp: 2026-12-13T19:44:35-07:00
 ---
 
 <div align="center">
@@ -19,38 +19,31 @@ timestamp: 2026-12-13T19:42:20-07:00
 
 **Maintained by [Rishi Ramesh](https://github.com/rrishi0309)**
 
-`Last updated: 2026-12-13 19:42:20 MST`
+`Last updated: 2026-12-13 19:44:35 MST`
 
 </div>
 
 ---
 
-## Why this exists
+## Find a skill
 
-Agents get better when they load the **narrowest skill** for the job — not a pile of generic prompts. This repo is the Boncom inventory: every installed skill has a source, trust notes, install path, and routing guidance.
+Choose the outcome you need. Each skill page lists supported clients, source, trust notes and installation details. Check availability in your current session before using a skill.
 
-| | Count |
-|---|---:|
-| Development | 64 |
-| SEO | 31 |
-| Writing | 1 |
-| Superpowers | 14 |
-| Boncom (authored in-house) | 1 |
-| **Total unique** | **111** |
-| Deferred (reviewed, not installed) | 23 |
-| Source repositories | 34 |
-
-## Quick start
-
-| Step | Link |
+| I want to… | Start here |
 |---|---|
-| Progressive disclosure entry | [`index.md`](index.md) |
-| Counts & scope | [`meta/catalog-overview.md`](meta/catalog-overview.md) |
-| Route skill vs agent vs tools | [`playbooks/agent-selection.md`](playbooks/agent-selection.md) |
-| Trust-reviewed install / update | [`playbooks/install-and-update.md`](playbooks/install-and-update.md) |
-| Per-skill concepts | [`skills/`](skills/) |
-| Deferred tools | [`deferred/`](deferred/) |
-| Change log | [`log.md`](log.md) |
+| Explore an unfamiliar codebase | [Understand Anything](skills/development/understand.md) builds a searchable graph |
+| Explain a workflow or architecture | [Archify](skills/development/archify.md) for an interactive diagram, [Visual Explainer](skills/development/visual-explainer.md) for an illustrated walkthrough |
+| Change how the assistant responds | [i-have-adhd](skills/development/i-have-adhd.md) for one step at a time, [Caveman](skills/development/caveman.md) for terse replies |
+| Edit copy or review a page | [Humanizer](skills/writing/humanizer.md) for voice, [SEO content](skills/seo/seo-content.md) for content quality, [technical SEO](skills/seo/seo-technical.md) for crawl issues |
+| Prepare a deliverable | [Word](skills/development/docx.md) · [Slides](skills/development/pptx.md) · [Spreadsheets](skills/development/xlsx.md) · [PDF](skills/development/pdf.md) |
+| Check a web interface | [Design review](skills/development/frontend-design-review.md) · [Accessibility](skills/development/accessibility.md) · [Browser testing](skills/development/playwright-cli.md) |
+| Investigate a failure | [Systematic debugging](skills/superpowers/systematic-debugging.md) |
+
+**Browse by category** · [Development](skills/development/index.md) · [SEO](skills/seo/index.md) · [Writing](skills/writing/index.md) · [Superpowers](skills/superpowers/index.md) · [Boncom](skills/boncom/index.md)
+
+**For agents** · [Routing instructions](AGENTS.md) · [Installed skills JSON](catalog.json) · [OKF index](index.md)
+
+See [counts and scope](meta/catalog-overview.md), [deferred tools](deferred/index.md) and the [change log](log.md).
 
 ## Source repositories
 
@@ -436,15 +429,16 @@ A focused finish pass for typography, icons, controls, and interaction states.
 
 ## Maintenance
 
-Treat every install or update as a fresh trust decision. See [`playbooks/install-and-update.md`](playbooks/install-and-update.md).
+Review [installation and update guidance](playbooks/install-and-update.md) before changing an installation. Use each skill’s own instructions to preserve its source and installation method.
+
+After editing skill pages and their Markdown indexes, refresh the JSON with Python 3. The exporter reads the single-line front matter under `skills/<category>/` and leaves the pages untouched.
 
 ```bash
-# Normal skill (pinned CLI)
-npx -y skills@1.5.18 add <owner/repository> --skill <exact-name> -g -a claude-code -y --copy
-
-# Regenerate from legacy monoliths (if present)
-python3 scripts/build_okf_catalog.py
+python3 scripts/export_catalog.py
+python3 scripts/export_catalog.py --check
 ```
+
+The legacy migration script `scripts/build_okf_catalog.py` rebuilds pages from older catalogs and can overwrite current edits.
 
 ## Maintainer
 

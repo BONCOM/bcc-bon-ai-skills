@@ -6,6 +6,8 @@ okf_version: "0.1"
 
 # Start here
 
+* [Agent guide](./AGENTS.md) - Filter the [JSON inventory](./catalog.json) by client and task
+
 * [Catalog overview](./meta/catalog-overview.md) - Counts, scope, and how to navigate
 * [Agent selection](./playbooks/agent-selection.md) - Route skills vs agents vs direct tools
 * [Install and update](./playbooks/install-and-update.md) - Trust-reviewed install process

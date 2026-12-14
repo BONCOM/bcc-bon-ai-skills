@@ -1,6 +1,8 @@
 # Catalog Update Log
 
 ## 2026-12-13
+Added a [task guide](README.md#find-a-skill), [agent instructions](AGENTS.md) and a [generated inventory](catalog.json) for the existing 111 skills. No installations changed.
+
 Added four skill entries for Claude Code, Codex, Cursor, and Antigravity.
 
 * [`i-have-adhd`](/skills/development/i-have-adhd.md) from [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd/tree/658a9d0ff51e087300d864d8fa3569426337f997).
