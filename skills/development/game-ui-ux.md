@@ -1,10 +1,10 @@
 ---
 type: Agent Skill
 title: game-ui-ux
-description: "Design and verify game HUDs, menus, controls, and pause overlays. Check focus, touch and controller navigation, safe areas, and whether important information survives narrow screens."
-resource: "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/88cd631ecabee53d1a5d0bdb3e05bfab095249a8/skills/disciplines/game-ui-ux/SKILL.md"
+description: "Design and verify game HUDs, menus, controls, and pause overlays. Check controller focus, safe areas after rotation, touch targets, and readability."
+resource: "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/6ca41c9734d9cceac8fd87092523d89d8dbe9793/skills/disciplines/game-ui-ux/SKILL.md"
 tags: [development, installed, game-ux]
-timestamp: 2026-11-20T14:45:10-07:00
+timestamp: 2026-12-14T17:05:19Z
 category: development
 group: Game UX
 license: Apache-2.0
@@ -25,7 +25,7 @@ Design and verify game HUDs, menus, controls, and pause overlays. Check focus, t
 
 Markdown and examples for multiple engines. Use the project's existing engine and UI stack.
 
-License Apache-2.0. Installed files match the reviewed upstream revision `c6ca6c41c8`.
+License Apache-2.0. Verified the complete installed skill folder against the upstream revision below.
 
 # Install or update
 
@@ -36,9 +36,9 @@ ln -s ~/.claude/skills/game-ui-ux ~/.gemini/config/skills/game-ui-ux  # First in
 
 # Upstream revision
 
-Limits the Godot mobile safe-area workaround to mobile platforms. [Verified source at `88cd631`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/88cd631ecabee53d1a5d0bdb3e05bfab095249a8/skills/disciplines/game-ui-ux/SKILL.md).
+Refreshes Godot 4.7–4.8 examples for window and safe-area changes, modal focus restoration and menu-stack input. Adds checks for rotation and controller navigation on target hardware. [Verified source at `6ca41c9`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/6ca41c9734d9cceac8fd87092523d89d8dbe9793/skills/disciplines/game-ui-ux/SKILL.md).
 
 # Sources
 
-- [Upstream SKILL.md](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/88cd631ecabee53d1a5d0bdb3e05bfab095249a8/skills/disciplines/game-ui-ux/SKILL.md)
+- [Upstream SKILL.md](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/6ca41c9734d9cceac8fd87092523d89d8dbe9793/skills/disciplines/game-ui-ux/SKILL.md)
 - [Routing playbook](/playbooks/agent-selection.md)

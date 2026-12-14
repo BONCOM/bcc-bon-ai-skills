@@ -1,10 +1,10 @@
 ---
 type: Agent Skill
 title: modern-web-guidance
-description: "Look up browser support and fallbacks for responsive layouts, forms, typography, and native components such as tooltips and skeletons."
-resource: "https://github.com/GoogleChrome/modern-web-guidance/blob/583b65a74d801452949eee62242c1e432b804b1e/skills/modern-web-guidance/SKILL.md"
+description: "Look up browser support and fallbacks for responsive layouts, typography, forms, and native components such as rating controls, tooltips, and skeletons."
+resource: "https://github.com/GoogleChrome/modern-web-guidance/blob/f86bda736bdb4cf7391e097b74adb0c2c8b700d0/skills/modern-web-guidance/SKILL.md"
 tags: [development, installed, frontend-and-ui]
-timestamp: 2026-11-20T14:45:10-07:00
+timestamp: 2026-12-14T17:05:19Z
 category: development
 group: Frontend and UI
 license: Apache-2.0
@@ -25,7 +25,7 @@ Look up browser support and fallbacks for responsive layouts, forms, typography,
 
 Markdown guides. The upstream search and retrieval workflow uses the companion npm CLI on demand. Use generic web-platform queries. The upstream trigger covers a wide range of frontend work. The catalog routes it to compatibility and native web platform questions.
 
-License Apache-2.0. Installed files match the reviewed upstream revision `64a6d708f5`.
+License Apache-2.0. Verified the complete installed skill folder against the upstream revision below.
 
 # Install or update
 
@@ -36,9 +36,9 @@ ln -s ~/.claude/skills/modern-web-guidance ~/.gemini/config/skills/modern-web-gu
 
 # Upstream revision
 
-Version 1.0.4 adds skeleton UI guidance and moves tooltip guidance into its own component reference. It updates native browser feature support and fallbacks. [Verified source at `583b65a`](https://github.com/GoogleChrome/modern-web-guidance/blob/583b65a74d801452949eee62242c1e432b804b1e/skills/modern-web-guidance/SKILL.md).
+Version 1.0.5 adds star-rating controls and non-rectangular CSS shapes. It revises streaming HTML, WebMCP tool registration, passkeys and post-quantum Web Crypto guidance. The update changes Markdown guides only. [Verified source at `f86bda7`](https://github.com/GoogleChrome/modern-web-guidance/blob/f86bda736bdb4cf7391e097b74adb0c2c8b700d0/skills/modern-web-guidance/SKILL.md).
 
 # Sources
 
-- [Upstream SKILL.md](https://github.com/GoogleChrome/modern-web-guidance/blob/583b65a74d801452949eee62242c1e432b804b1e/skills/modern-web-guidance/SKILL.md)
+- [Upstream SKILL.md](https://github.com/GoogleChrome/modern-web-guidance/blob/f86bda736bdb4cf7391e097b74adb0c2c8b700d0/skills/modern-web-guidance/SKILL.md)
 - [Routing playbook](/playbooks/agent-selection.md)

@@ -309,7 +309,7 @@
   {
     "name": "game-feel",
     "category": "development",
-    "description": "Tune interaction feedback for selecting, succeeding, failing, and finishing a game action. Set feedback intensity, preserve input responsiveness, and validate it in playtests.",
+    "description": "Tune action feedback and test overlapping hits, input during hit-stop, scene transitions, and reduced-motion settings.",
     "available_in": [
       "Claude Code",
       "Gemini CLI",
@@ -317,12 +317,12 @@
       "Antigravity"
     ],
     "path": "skills/development/game-feel.md",
-    "resource": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/88cd631ecabee53d1a5d0bdb3e05bfab095249a8/skills/disciplines/game-feel/SKILL.md"
+    "resource": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/6ca41c9734d9cceac8fd87092523d89d8dbe9793/skills/disciplines/game-feel/SKILL.md"
   },
   {
     "name": "game-ui-ux",
     "category": "development",
-    "description": "Design and verify game HUDs, menus, controls, and pause overlays. Check focus, touch and controller navigation, safe areas, and whether important information survives narrow screens.",
+    "description": "Design and verify game HUDs, menus, controls, and pause overlays. Check controller focus, safe areas after rotation, touch targets, and readability.",
     "available_in": [
       "Claude Code",
       "Gemini CLI",
@@ -330,7 +330,7 @@
       "Antigravity"
     ],
     "path": "skills/development/game-ui-ux.md",
-    "resource": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/88cd631ecabee53d1a5d0bdb3e05bfab095249a8/skills/disciplines/game-ui-ux/SKILL.md"
+    "resource": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/6ca41c9734d9cceac8fd87092523d89d8dbe9793/skills/disciplines/game-ui-ux/SKILL.md"
   },
   {
     "name": "gcloud",
@@ -504,7 +504,7 @@
   {
     "name": "modern-web-guidance",
     "category": "development",
-    "description": "Look up browser support and fallbacks for responsive layouts, forms, typography, and native components such as tooltips and skeletons.",
+    "description": "Look up browser support and fallbacks for responsive layouts, typography, forms, and native components such as rating controls, tooltips, and skeletons.",
     "available_in": [
       "Claude Code",
       "Gemini CLI",
@@ -512,7 +512,7 @@
       "Antigravity"
     ],
     "path": "skills/development/modern-web-guidance.md",
-    "resource": "https://github.com/GoogleChrome/modern-web-guidance/blob/583b65a74d801452949eee62242c1e432b804b1e/skills/modern-web-guidance/SKILL.md"
+    "resource": "https://github.com/GoogleChrome/modern-web-guidance/blob/f86bda736bdb4cf7391e097b74adb0c2c8b700d0/skills/modern-web-guidance/SKILL.md"
   },
   {
     "name": "node",

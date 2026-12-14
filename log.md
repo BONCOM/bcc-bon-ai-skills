@@ -1,5 +1,19 @@
 # Catalog Update Log
 
+## 2026-12-14
+
+Verified 110 approved entries across 33 upstream repositories, including all 31 SEO skills and 16 app-managed catalog entries. Refreshed three standalone skills and verified the installed files and discovery links for each listed app.
+
+- [`game-feel`](/skills/development/game-feel.md) and [`game-ui-ux`](/skills/development/game-ui-ux.md) update the Godot and Unity examples for overlapping hit-stop, scene cleanup, controller focus and safe areas after rotation. [Upstream change `6ca41c9`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/commit/6ca41c9734d9cceac8fd87092523d89d8dbe9793).
+- [`modern-web-guidance`](/skills/development/modern-web-guidance.md) 1.0.5 adds star-rating and CSS shape guides. It revises streaming HTML, WebMCP registration, passkeys and browser cryptography guidance. [Upstream release commit `f86bda7`](https://github.com/GoogleChrome/modern-web-guidance/commit/f86bda736bdb4cf7391e097b74adb0c2c8b700d0).
+
+Reviewed the changed files and packaging at the pinned revisions. Both sources retain Apache-2.0 licenses, and the installed updates contain Markdown guides and examples. Claude Code's updater confirmed that `code-simplifier`, `skill-creator` and Superpowers are current for its marketplace. Cursor's published Superpowers pin matches its installed package. Preserved the customized [`find-skills`](/skills/development/find-skills.md) and the historical [`gh`](/skills/development/gh.md) installation. [Marketplace revisions](/skills/superpowers/index.md#marketplace-versions).
+
+**Flagged for review** — four upstream additions outside the approved catalog.
+
+- `gamedev-skills/awesome-gamedev-agent-skills` adds [`game-visuals`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/6ca41c9734d9cceac8fd87092523d89d8dbe9793/skills/disciplines/game-visuals/SKILL.md) for lighting and effects, [`web-game-playtest`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/6ca41c9734d9cceac8fd87092523d89d8dbe9793/skills/web-engines/web-game-playtest/SKILL.md) for browser-based game checks and [`game-loop`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/6ca41c9734d9cceac8fd87092523d89d8dbe9793/skills/workflows/game-loop/SKILL.md) for iterative game development. The latter two bundle a script and need a runtime review.
+- `google/skills` adds [`compute-mig-healthcheck-troubleshooting`](https://github.com/google/skills/blob/dc5f668aa2364f2eee1f0cf3acf7ea3a93af4303/skills/cloud/compute-mig-healthcheck-troubleshooting/SKILL.md) for Compute Engine managed instance group health checks, probe timeouts and autohealing loops.
+
 ## 2026-12-13
 Added a [task guide](README.md#find-a-skill), [agent instructions](AGENTS.md) and a [generated inventory](catalog.json) for the existing 111 skills. No installations changed.
 

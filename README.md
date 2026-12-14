@@ -78,8 +78,8 @@ One row per upstream GitHub repo. Expand a pack below for a short summary — fu
 | [`wshobson/agents`](https://github.com/wshobson/agents) | 1 | 2026-10-30 | 2026-11-05 |
 | [`emilkowalski/skills`](https://github.com/emilkowalski/skills) | 3 | 2026-11-13 | 2026-11-15 |
 | [`addyosmani/web-quality-skills`](https://github.com/addyosmani/web-quality-skills) | 1 | 2026-08-24 | 2026-08-24 |
-| [`GoogleChrome/modern-web-guidance`](https://github.com/GoogleChrome/modern-web-guidance) | 1 | 2026-11-16 | 2026-11-16 |
-| [`gamedev-skills/awesome-gamedev-agent-skills`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | 3 | 2026-11-11 | 2026-11-12 |
+| [`GoogleChrome/modern-web-guidance`](https://github.com/GoogleChrome/modern-web-guidance) | 1 | 2026-12-14 | 2026-12-14 |
+| [`gamedev-skills/awesome-gamedev-agent-skills`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | 3 | 2026-12-14 | 2026-12-14 |
 | [`jakubkrehel/make-interfaces-feel-better`](https://github.com/jakubkrehel/make-interfaces-feel-better) | 1 | 2026-11-18 | 2026-11-18 |
 | [`ayghri/i-have-adhd`](https://github.com/ayghri/i-have-adhd) | 1 | 2026-10-19 | 2026-12-10 |
 | [`nicobailon/visual-explainer`](https://github.com/nicobailon/visual-explainer) | 1 | 2026-11-25 | 2026-11-25 |
@@ -395,7 +395,7 @@ Evidence-led accessibility audits of rendered web interfaces.
 </details>
 
 <details>
-<summary><a href="https://github.com/GoogleChrome/modern-web-guidance"><strong>GoogleChrome/modern-web-guidance</strong></a> · <strong>1</strong> skill · skills updated <code>2026-11-16</code> · repo <code>2026-11-16</code></summary>
+<summary><a href="https://github.com/GoogleChrome/modern-web-guidance"><strong>GoogleChrome/modern-web-guidance</strong></a> · <strong>1</strong> skill · skills updated <code>2026-12-14</code> · repo <code>2026-12-14</code></summary>
 
 Browser-platform guidance from the Chrome team for native UI patterns and compatibility.
 
@@ -406,7 +406,7 @@ Browser-platform guidance from the Chrome team for native UI patterns and compat
 </details>
 
 <details>
-<summary><a href="https://github.com/gamedev-skills/awesome-gamedev-agent-skills"><strong>gamedev-skills/awesome-gamedev-agent-skills</strong></a> · <strong>3</strong> skills · skills updated <code>2026-11-11</code> · repo <code>2026-11-12</code></summary>
+<summary><a href="https://github.com/gamedev-skills/awesome-gamedev-agent-skills"><strong>gamedev-skills/awesome-gamedev-agent-skills</strong></a> · <strong>3</strong> skills · skills updated <code>2026-12-14</code> · repo <code>2026-12-14</code></summary>
 
 Cross-engine game design guidance for player-facing interface and feedback.
 
