@@ -2,7 +2,7 @@
 type: Agent Skill
 title: seo-dataforseo
 description: "Live SERPs, keyword volume and intent, backlinks, business listings, competitor data, image results, and measured AI mentions come from this extension. It routes among the DataForSEO MCP modules and labels the returned evidence as live vendor data."
-resource: "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-dataforseo/SKILL.md"
+resource: "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-dataforseo/SKILL.md"
 tags: [seo, installed]
 timestamp: 2026-11-20T00:00:00Z
 category: seo
@@ -42,11 +42,11 @@ Requires the DataForSEO extension, MCP server, and paid credentials. Its 79+ too
 
 # Upstream revision
 
-Updates the cost tiers to match v3 API paths and the number of submitted items. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo-dataforseo/SKILL.md).
+The 3.0.0 release updates the version in the skill front matter. [Verified source at `e878b34`](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-dataforseo/SKILL.md).
 
 # Citations
 
-[1] [seo-dataforseo source](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-dataforseo/SKILL.md)
+[1] [seo-dataforseo source](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-dataforseo/SKILL.md)
 
 # Related
 

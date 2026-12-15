@@ -2,7 +2,7 @@
 type: Agent Skill
 title: seo-flow
 description: "The FLOW method and its stage-specific evidence prompts live in this skill. It selects from the Find, Leverage, Optimize, Win, and Local prompt sets so the analysis starts from a defined decision question instead of a broad SEO request."
-resource: "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-flow/SKILL.md"
+resource: "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-flow/SKILL.md"
 tags: [seo, installed]
 timestamp: 2026-11-20T00:00:00Z
 category: seo
@@ -42,11 +42,11 @@ Instruction and prompt-library content; no required executable or API. The embed
 
 # Upstream revision
 
-Version 2.7.1 includes the FLOW routing reference. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo-flow/SKILL.md).
+The 3.0.0 release updates the version in the skill front matter. [Verified source at `e878b34`](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-flow/SKILL.md).
 
 # Citations
 
-[1] [seo-flow source](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-flow/SKILL.md)
+[1] [seo-flow source](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-flow/SKILL.md)
 
 # Related
 

@@ -2,7 +2,7 @@
 type: Agent Skill
 title: seo-firecrawl
 description: "Choose Firecrawl when an audit needs JavaScript-rendered scraping, URL discovery, a site map, broken-link coverage, or a larger crawl than the base fetcher can provide. This extension exposes crawl, map, scrape, and in-site search operations."
-resource: "https://github.com/AgriciDaniel/claude-seo/blob/main/extensions/firecrawl/skills/seo-firecrawl/SKILL.md"
+resource: "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/extensions/firecrawl/skills/seo-firecrawl/SKILL.md"
 tags: [seo, installed]
 timestamp: 2026-11-20T00:00:00Z
 category: seo
@@ -42,11 +42,11 @@ npx -y skills@1.5.18 add https://github.com/AgriciDaniel/claude-seo/tree/main/ex
 
 # Upstream revision
 
-Updates the extension metadata to version 2.7.1. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/extensions/firecrawl/skills/seo-firecrawl/SKILL.md).
+The 3.0.0 release updates the version in the skill front matter. [Verified source at `e878b34`](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/extensions/firecrawl/skills/seo-firecrawl/SKILL.md).
 
 # Citations
 
-[1] [seo-firecrawl source](https://github.com/AgriciDaniel/claude-seo/blob/main/extensions/firecrawl/skills/seo-firecrawl/SKILL.md)
+[1] [seo-firecrawl source](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/extensions/firecrawl/skills/seo-firecrawl/SKILL.md)
 
 # Related
 

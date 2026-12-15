@@ -2,7 +2,7 @@
 type: Agent Skill
 title: seo-cluster
 description: "Keyword groups based on overlapping Google top-ten results are the input to this skill's hub-and-spoke planning. It produces cluster plans, internal-link matrices, and interactive maps; content creation is optional and separate."
-resource: "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-cluster/SKILL.md"
+resource: "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-cluster/SKILL.md"
 tags: [seo, installed]
 timestamp: 2026-11-20T00:00:00Z
 category: seo
@@ -42,11 +42,11 @@ Uses shared scripts and live SERP data to compare result overlap, then writes pl
 
 # Upstream revision
 
-Computes reproducible URL overlap from saved organic results and marks pairs with insufficient evidence. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo-cluster/SKILL.md).
+The 3.0.0 release updates the version in the skill front matter. [Verified source at `e878b34`](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-cluster/SKILL.md).
 
 # Citations
 
-[1] [seo-cluster source](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-cluster/SKILL.md)
+[1] [seo-cluster source](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-cluster/SKILL.md)
 
 # Related
 

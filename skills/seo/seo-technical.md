@@ -2,7 +2,7 @@
 type: Agent Skill
 title: seo-technical
 description: "Crawlability, indexability, URL structure, mobile behavior, security headers, JavaScript rendering, structured data, Core Web Vitals, and IndexNow checks form this technical audit. The skill keeps those findings separate from content strategy and records which crawler or protocol each rule affects."
-resource: "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-technical/SKILL.md"
+resource: "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-technical/SKILL.md"
 tags: [seo, installed]
 timestamp: 2026-11-20T00:00:00Z
 category: seo
@@ -42,11 +42,11 @@ Crawls public URLs, headers, robots files, sitemaps, and rendered pages through 
 
 # Upstream revision
 
-Adds challenge-response handling and an origin-scoped, raw HTTP access-header workflow for staging sites. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo-technical/SKILL.md).
+The 3.0.0 release updates the version in the skill front matter. [Verified source at `e878b34`](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-technical/SKILL.md).
 
 # Citations
 
-[1] [seo-technical source](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-technical/SKILL.md)
+[1] [seo-technical source](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-technical/SKILL.md)
 
 # Related
 

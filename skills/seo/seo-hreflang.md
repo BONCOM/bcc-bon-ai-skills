@@ -2,7 +2,7 @@
 type: Agent Skill
 title: seo-hreflang
 description: "International targeting across HTML, HTTP headers, or XML sitemaps gets a focused audit and generator here. The checks cover language and region codes, self references, reciprocal return links, canonical alignment, and the single `x-default` fallback."
-resource: "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-hreflang/SKILL.md"
+resource: "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-hreflang/SKILL.md"
 tags: [seo, installed]
 timestamp: 2026-11-20T00:00:00Z
 category: seo
@@ -42,11 +42,11 @@ Fetches all language variants needed to validate bidirectional relationships and
 
 # Upstream revision
 
-Version 2.7.1 includes the international SEO validation reference. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo-hreflang/SKILL.md).
+The 3.0.0 release updates the version in the skill front matter. [Verified source at `e878b34`](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-hreflang/SKILL.md).
 
 # Citations
 
-[1] [seo-hreflang source](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-hreflang/SKILL.md)
+[1] [seo-hreflang source](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-hreflang/SKILL.md)
 
 # Related
 

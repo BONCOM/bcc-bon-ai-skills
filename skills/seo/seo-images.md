@@ -2,7 +2,7 @@
 type: Agent Skill
 title: seo-images
 description: "Existing image assets can be checked for alt text, dimensions, formats, responsive sources, lazy loading, CLS risk, file size, metadata, and search visibility. The same skill can plan or run WebP/AVIF conversion and IPTC/XMP updates when local files are supplied."
-resource: "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-images/SKILL.md"
+resource: "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-images/SKILL.md"
 tags: [seo, installed]
 timestamp: 2026-11-20T00:00:00Z
 category: seo
@@ -42,11 +42,11 @@ Fetches pages and image URLs; file-optimization scripts can rewrite local image 
 
 # Upstream revision
 
-Distinguishes content, control, and decorative images and documents exact and perceptual duplicate-image checks. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo-images/SKILL.md).
+The 3.0.0 release updates the version in the skill front matter. [Verified source at `e878b34`](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-images/SKILL.md).
 
 # Citations
 
-[1] [seo-images source](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-images/SKILL.md)
+[1] [seo-images source](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-images/SKILL.md)
 
 # Related
 

@@ -2,7 +2,7 @@
 type: Agent Skill
 title: seo-drift
 description: "A known-good page baseline lets this skill detect SEO regressions after content or deployment changes. It compares titles, canonicals, robots directives, headings, schema, links, and other critical elements, then keeps a local comparison history."
-resource: "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-drift/SKILL.md"
+resource: "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-drift/SKILL.md"
 tags: [seo, installed]
 timestamp: 2026-11-20T00:00:00Z
 category: seo
@@ -42,11 +42,11 @@ Fetches target pages and writes baseline and history state through shared script
 
 # Upstream revision
 
-Version 2.7.1 keeps independent JSON-LD order changes from generating drift findings. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo-drift/SKILL.md).
+The 3.0.0 release updates the version in the skill front matter. [Verified source at `e878b34`](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-drift/SKILL.md).
 
 # Citations
 
-[1] [seo-drift source](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-drift/SKILL.md)
+[1] [seo-drift source](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-drift/SKILL.md)
 
 # Related
 

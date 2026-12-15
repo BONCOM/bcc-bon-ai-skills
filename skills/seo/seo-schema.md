@@ -2,7 +2,7 @@
 type: Agent Skill
 title: seo-schema
 description: "Schema.org detection, validation, and generation are grouped in this skill, with JSON-LD as the preferred format. It checks required properties, data types, absolute URLs, dates, deprecated types, and current Google rich-result support before proposing code."
-resource: "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-schema/SKILL.md"
+resource: "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-schema/SKILL.md"
 tags: [seo, installed]
 timestamp: 2026-11-20T00:00:00Z
 category: seo
@@ -42,11 +42,11 @@ Fetches page source and may consult mutable Schema.org and Google rich-result do
 
 # Upstream revision
 
-Adds a jurisdiction check before recommending review markup and clarifies how to report markup hidden by crawler gating. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo-schema/SKILL.md).
+The 3.0.0 release updates the version in the skill front matter. [Verified source at `e878b34`](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-schema/SKILL.md).
 
 # Citations
 
-[1] [seo-schema source](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-schema/SKILL.md)
+[1] [seo-schema source](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-schema/SKILL.md)
 
 # Related
 

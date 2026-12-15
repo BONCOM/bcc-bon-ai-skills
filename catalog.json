@@ -252,12 +252,12 @@
       "Antigravity"
     ],
     "path": "skills/development/fastapi.md",
-    "resource": "https://github.com/fastapi/fastapi/blob/master/fastapi/.agents/skills/fastapi/SKILL.md"
+    "resource": "https://github.com/fastapi/fastapi/blob/ca545f03482dbe765086e35dca4a291f2bc968c3/fastapi/.agents/skills/fastapi/SKILL.md"
   },
   {
     "name": "find-skills",
     "category": "development",
-    "description": "Discover and install agent skills from skills.sh when the user asks how to do X, whether a skill exists for X, or wants to extend agent capabilities. Searches the registry, checks install counts and source reputation, then offers install commands.",
+    "description": "Find installable agent skills on skills.sh when the user asks for one. Review source reputation and install counts before suggesting install commands.",
     "available_in": [
       "Cursor",
       "Claude Code",
@@ -265,7 +265,7 @@
       "Antigravity"
     ],
     "path": "skills/development/find-skills.md",
-    "resource": "https://github.com/vercel-labs/skills/blob/main/skills/find-skills/SKILL.md"
+    "resource": "https://github.com/vercel-labs/skills/blob/48f4d097ff5bf9692d28d728c345356aecf85c25/skills/find-skills/SKILL.md"
   },
   {
     "name": "firebase-firestore",
@@ -343,7 +343,7 @@
       "Antigravity"
     ],
     "path": "skills/development/gcloud.md",
-    "resource": "https://github.com/google/skills/blob/main/skills/cloud/gcloud/SKILL.md"
+    "resource": "https://github.com/google/skills/blob/0aa88eec8414cb37cf3fd7c55cf699bbe277b559/skills/cloud/gcloud/SKILL.md"
   },
   {
     "name": "gemini-api",
@@ -395,7 +395,7 @@
       "Antigravity"
     ],
     "path": "skills/development/google-cloud-recipe-auth.md",
-    "resource": "https://github.com/google/skills/blob/main/skills/cloud/google-cloud-recipe-auth/SKILL.md"
+    "resource": "https://github.com/google/skills/blob/0aa88eec8414cb37cf3fd7c55cf699bbe277b559/skills/cloud/google-cloud-recipe-auth/SKILL.md"
   },
   {
     "name": "google-cloud-solution-architecture",
@@ -743,7 +743,7 @@
       "Antigravity"
     ],
     "path": "skills/development/understand.md",
-    "resource": "https://github.com/Egonex-AI/Understand-Anything/blob/main/understand-anything-plugin/skills/understand/SKILL.md"
+    "resource": "https://github.com/KnowifyLab/Understand-Anything/blob/29766a15babc59961b7a81fd2f1edccefe524268/understand-anything-plugin/skills/understand/SKILL.md"
   },
   {
     "name": "vercel-composition-patterns",
@@ -839,7 +839,7 @@
   {
     "name": "seo-ahrefs",
     "category": "seo",
-    "description": "Ahrefs domain metrics, referring domains, backlinks, anchors, organic keywords, and Content Explorer results are the scope of this extension. It pairs paid Ahrefs evidence with `seo-backlinks` so cross-source discrepancies remain visible.",
+    "description": "Historical Ahrefs extension for domain metrics, referring domains, backlinks, anchors, and keywords. Claude SEO 3.0.0 retired this extension.",
     "available_in": [
       "Cursor",
       "Claude Code",
@@ -847,7 +847,7 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-ahrefs.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/main/extensions/ahrefs/skills/seo-ahrefs/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/extensions/ahrefs/skills/seo-ahrefs/SKILL.md"
   },
   {
     "name": "seo-audit",
@@ -860,12 +860,12 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-audit.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-audit/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-audit/SKILL.md"
   },
   {
     "name": "seo-backlinks",
     "category": "seo",
-    "description": "Referring-domain analysis, anchor distribution, toxic-link review, link gaps, new or lost links, and disavow evidence are handled here. The skill merges Common Crawl and a verification crawler with optional Moz, Bing Webmaster, Ahrefs, or DataForSEO data instead of pretending one source is complete.",
+    "description": "Review backlink profiles, anchor text, link gaps, and disavow evidence using Common Crawl, verified link checks, Bing Webmaster, or paid DataForSEO.",
     "available_in": [
       "Cursor",
       "Claude Code",
@@ -873,7 +873,7 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-backlinks.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-backlinks/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-backlinks/SKILL.md"
   },
   {
     "name": "seo-bing",
@@ -886,7 +886,7 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-bing.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/main/extensions/bing-webmaster/skills/seo-bing/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/extensions/bing-webmaster/skills/seo-bing/SKILL.md"
   },
   {
     "name": "seo-cluster",
@@ -899,7 +899,7 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-cluster.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-cluster/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-cluster/SKILL.md"
   },
   {
     "name": "seo-competitor-pages",
@@ -912,7 +912,7 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-competitor-pages.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-competitor-pages/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-competitor-pages/SKILL.md"
   },
   {
     "name": "seo-content-brief",
@@ -925,7 +925,7 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-content-brief.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-content-brief/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/0c5d0097cb25bb0627ba2fc376bf7d569e9bc692/skills/seo-content-brief/SKILL.md"
   },
   {
     "name": "seo-content",
@@ -938,7 +938,7 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-content.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-content/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-content/SKILL.md"
   },
   {
     "name": "seo-dataforseo",
@@ -951,7 +951,7 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-dataforseo.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-dataforseo/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-dataforseo/SKILL.md"
   },
   {
     "name": "seo-drift",
@@ -964,7 +964,7 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-drift.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-drift/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-drift/SKILL.md"
   },
   {
     "name": "seo-ecommerce",
@@ -977,7 +977,7 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-ecommerce.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-ecommerce/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-ecommerce/SKILL.md"
   },
   {
     "name": "seo-firecrawl",
@@ -990,7 +990,7 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-firecrawl.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/main/extensions/firecrawl/skills/seo-firecrawl/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/extensions/firecrawl/skills/seo-firecrawl/SKILL.md"
   },
   {
     "name": "seo-flow",
@@ -1003,7 +1003,7 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-flow.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-flow/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-flow/SKILL.md"
   },
   {
     "name": "seo-geo",
@@ -1016,7 +1016,7 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-geo.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-geo/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-geo/SKILL.md"
   },
   {
     "name": "seo-google",
@@ -1029,7 +1029,7 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-google.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-google/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-google/SKILL.md"
   },
   {
     "name": "seo-hreflang",
@@ -1042,7 +1042,7 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-hreflang.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-hreflang/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-hreflang/SKILL.md"
   },
   {
     "name": "seo-image-gen",
@@ -1055,7 +1055,7 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-image-gen.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-image-gen/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-image-gen/SKILL.md"
   },
   {
     "name": "seo-images",
@@ -1068,7 +1068,7 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-images.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-images/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-images/SKILL.md"
   },
   {
     "name": "seo-local",
@@ -1081,7 +1081,7 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-local.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-local/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-local/SKILL.md"
   },
   {
     "name": "seo-maps",
@@ -1094,7 +1094,7 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-maps.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-maps/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-maps/SKILL.md"
   },
   {
     "name": "seo-page",
@@ -1107,7 +1107,7 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-page.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-page/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-page/SKILL.md"
   },
   {
     "name": "seo-plan",
@@ -1120,12 +1120,12 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-plan.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-plan/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-plan/SKILL.md"
   },
   {
     "name": "seo-profound",
     "category": "seo",
-    "description": "Time-series brand citation rates, prompt coverage, co-cited competitors, and spike or drop alerts across ChatGPT and Perplexity come from Profound. The extension complements point-in-time vendor checks by making weekly and monthly citation trends the primary evidence.",
+    "description": "Historical Profound extension for AI search citations, prompt coverage, and visibility trends. Claude SEO 3.0.0 retired this extension.",
     "available_in": [
       "Cursor",
       "Claude Code",
@@ -1133,7 +1133,7 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-profound.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/main/extensions/profound/skills/seo-profound/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/extensions/profound/skills/seo-profound/SKILL.md"
   },
   {
     "name": "seo-programmatic",
@@ -1146,7 +1146,7 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-programmatic.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-programmatic/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-programmatic/SKILL.md"
   },
   {
     "name": "seo-schema",
@@ -1159,12 +1159,12 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-schema.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-schema/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-schema/SKILL.md"
   },
   {
     "name": "seo-seranking",
     "category": "seo",
-    "description": "SE Ranking supplies live AI Share of Voice across ChatGPT, Gemini, Perplexity, Google AI Overviews, and AI Mode, along with SERP, backlink, and competitor data. This skill reports each platform separately with sample-size context.",
+    "description": "Historical SE Ranking extension for AI Share of Voice, SERP, backlink, and competitor data. Claude SEO 3.0.0 retired this extension.",
     "available_in": [
       "Cursor",
       "Claude Code",
@@ -1172,7 +1172,7 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-seranking.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/main/extensions/seranking/skills/seo-seranking/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/extensions/seranking/skills/seo-seranking/SKILL.md"
   },
   {
     "name": "seo-sitemap",
@@ -1185,7 +1185,7 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-sitemap.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-sitemap/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-sitemap/SKILL.md"
   },
   {
     "name": "seo-sxo",
@@ -1198,7 +1198,7 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-sxo.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-sxo/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-sxo/SKILL.md"
   },
   {
     "name": "seo-technical",
@@ -1211,7 +1211,7 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-technical.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-technical/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-technical/SKILL.md"
   },
   {
     "name": "seo-unlighthouse",
@@ -1224,7 +1224,7 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-unlighthouse.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/main/extensions/unlighthouse/skills/seo-unlighthouse/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/extensions/unlighthouse/skills/seo-unlighthouse/SKILL.md"
   },
   {
     "name": "seo",
@@ -1237,7 +1237,7 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo/SKILL.md"
   },
   {
     "name": "brainstorming",

@@ -2,7 +2,7 @@
 type: Agent Skill
 title: seo-google
 description: "Search Console, PageSpeed Insights, CrUX history, sitemap status, GA4 organic traffic, and the Indexing API are routed through this skill. It adds Google's own measurements and index state to crawler-based observations."
-resource: "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-google/SKILL.md"
+resource: "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-google/SKILL.md"
 tags: [seo, installed]
 timestamp: 2026-11-20T00:00:00Z
 category: seo
@@ -42,11 +42,11 @@ Shared scripts read configuration from `~/.config/claude-seo/google-api.json` an
 
 # Upstream revision
 
-Version 2.7.1 includes updates to Google API workflows and partial-data reporting. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo-google/SKILL.md).
+The 3.0.0 release updates the version in the skill front matter. [Verified source at `e878b34`](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-google/SKILL.md).
 
 # Citations
 
-[1] [seo-google source](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-google/SKILL.md)
+[1] [seo-google source](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-google/SKILL.md)
 
 # Related
 

@@ -2,7 +2,7 @@
 type: Agent Skill
 title: seo-page
 description: "One URL is the unit of work for this analysis. It checks title and heading structure, content depth, canonicals and robots directives, social metadata, schema, images, internal links, and page-level performance without turning the request into a site crawl."
-resource: "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-page/SKILL.md"
+resource: "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-page/SKILL.md"
 tags: [seo, installed]
 timestamp: 2026-11-20T00:00:00Z
 category: seo
@@ -42,11 +42,11 @@ Fetches the requested URL and its linked assets, then runs local parsing and sco
 
 # Upstream revision
 
-Updates heading and image checks and documents raw HTTP access for staging sites using a supplied header. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo-page/SKILL.md).
+The 3.0.0 release updates the version in the skill front matter. [Verified source at `e878b34`](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-page/SKILL.md).
 
 # Citations
 
-[1] [seo-page source](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-page/SKILL.md)
+[1] [seo-page source](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-page/SKILL.md)
 
 # Related
 

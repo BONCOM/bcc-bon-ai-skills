@@ -3,9 +3,9 @@
 # Installed SEO skills
 
 * [seo](./seo.md) - Start here for a cross-discipline SEO request and route work to the relevant specialists. Workflows that call shared scripts require the Claude SEO runtime.
-* [seo-ahrefs](./seo-ahrefs.md) - Ahrefs domain metrics, referring domains, backlinks, anchors, organic keywords, and Content Explorer results are the scope of this extension. It pairs paid Ahre
+* [seo-ahrefs](./seo-ahrefs.md) - Historical Ahrefs extension for domain metrics, referring domains, backlinks, anchors, and keywords. Claude SEO 3.0.0 retired this extension.
 * [seo-audit](./seo-audit.md) - A full-site health check belongs here rather than in the single-page skill. The audit crawls up to 500 pages, detects the business type, selects always-on and c
-* [seo-backlinks](./seo-backlinks.md) - Referring-domain analysis, anchor distribution, toxic-link review, link gaps, new or lost links, and disavow evidence are handled here. The skill merges Common 
+* [seo-backlinks](./seo-backlinks.md) - Review backlink profiles, anchor text, link gaps, and disavow evidence using Common Crawl, verified link checks, Bing Webmaster, or paid DataForSEO.
 * [seo-bing](./seo-bing.md) - Bing Webmaster link data, Microsoft Copilot citation eligibility, and IndexNow submission to participating search engines are this extension's focus. It deliber
 * [seo-cluster](./seo-cluster.md) - Keyword groups based on overlapping Google top-ten results are the input to this skill's hub-and-spoke planning. It produces cluster plans, internal-link matric
 * [seo-competitor-pages](./seo-competitor-pages.md) - Comparison, alternatives, and category-roundup pages get a dedicated workflow here. It structures feature comparisons, verdict criteria, conversion paths, and s
@@ -25,10 +25,10 @@
 * [seo-maps](./seo-maps.md) - Maps-platform evidence is separate from the on-page work in `seo-local`. This skill supports geo-grid rank scans, GBP audits, review velocity, cross-platform NA
 * [seo-page](./seo-page.md) - One URL is the unit of work for this analysis. It checks title and heading structure, content depth, canonicals and robots directives, social metadata, schema, 
 * [seo-plan](./seo-plan.md) - SEO strategy for a new or existing site is different from an issue audit, and this skill handles that planning work. It captures goals and constraints, reviews 
-* [seo-profound](./seo-profound.md) - Time-series brand citation rates, prompt coverage, co-cited competitors, and spike or drop alerts across ChatGPT and Perplexity come from Profound. The extensio
+* [seo-profound](./seo-profound.md) - Historical Profound extension for AI search citations, prompt coverage, and visibility trends. Claude SEO 3.0.0 retired this extension.
 * [seo-programmatic](./seo-programmatic.md) - Pages generated at scale from CSV, JSON, an API, or a database need this planning and audit process. It evaluates record uniqueness and freshness, designs URL a
 * [seo-schema](./seo-schema.md) - Schema.org detection, validation, and generation are grouped in this skill, with JSON-LD as the preferred format. It checks required properties, data types, abs
-* [seo-seranking](./seo-seranking.md) - SE Ranking supplies live AI Share of Voice across ChatGPT, Gemini, Perplexity, Google AI Overviews, and AI Mode, along with SERP, backlink, and competitor data.
+* [seo-seranking](./seo-seranking.md) - Historical SE Ranking extension for AI Share of Voice, SERP, backlink, and competitor data. Claude SEO 3.0.0 retired this extension.
 * [seo-sitemap](./seo-sitemap.md) - XML sitemap validation and generation share this workflow. It checks protocol limits, status codes, canonical and noindex conflicts, `lastmod`, robots reference
 * [seo-sxo](./seo-sxo.md) - A technically sound page can still target the wrong intent or page type; this skill tests that mismatch. It reads the SERP backward, derives user stories from r
 * [seo-technical](./seo-technical.md) - Crawlability, indexability, URL structure, mobile behavior, security headers, JavaScript rendering, structured data, Core Web Vitals, and IndexNow checks form t

@@ -1,8 +1,8 @@
 ---
 type: Agent Skill
 title: seo-backlinks
-description: "Referring-domain analysis, anchor distribution, toxic-link review, link gaps, new or lost links, and disavow evidence are handled here. The skill merges Common Crawl and a verification crawler with optional Moz, Bing Webmaster, Ahrefs, or DataForSEO data instead of pretending one source is complete."
-resource: "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-backlinks/SKILL.md"
+description: "Review backlink profiles, anchor text, link gaps, and disavow evidence using Common Crawl, verified link checks, Bing Webmaster, or paid DataForSEO."
+resource: "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-backlinks/SKILL.md"
 tags: [seo, installed]
 timestamp: 2026-11-20T00:00:00Z
 category: seo
@@ -10,11 +10,11 @@ license: MIT
 available_in: Cursor, Claude Code, Codex and Antigravity
 ---
 
-Referring-domain analysis, anchor distribution, toxic-link review, link gaps, new or lost links, and disavow evidence are handled here. The skill merges Common Crawl and a verification crawler with optional Moz, Bing Webmaster, Ahrefs, or DataForSEO data instead of pretending one source is complete.
+Review backlink profiles, anchor text, link gaps, and disavow evidence using Common Crawl, verified link checks, Bing Webmaster, or paid DataForSEO.
 
 # When to use
 
-Referring-domain analysis, anchor distribution, toxic-link review, link gaps, new or lost links, and disavow evidence are handled here. The skill merges Common Crawl and a verification crawler with optional Moz, Bing Webmaster, Ahrefs, or DataForSEO data instead of pretending one source is complete.
+Review backlink profiles, anchor text, link gaps, and disavow evidence using Common Crawl, verified link checks, Bing Webmaster, or paid DataForSEO.
 
 # Installed at
 
@@ -32,7 +32,7 @@ MIT
 
 # Trust notes
 
-Shared scripts can read Moz and Bing credentials, query Common Crawl, crawl backlink URLs, and call DataForSEO when its MCP is connected. Network access is intrinsic; disavow output remains a recommendation, not an automatic submission.
+Shared scripts can use Bing credentials, query Common Crawl, crawl known backlink URLs, and call DataForSEO through its MCP integration. The skill drafts disavow recommendations for review.
 
 # Install / update
 
@@ -42,11 +42,11 @@ Shared scripts can read Moz and Bing credentials, query Common Crawl, crawl back
 
 # Upstream revision
 
-Version 2.7.1 carries forward the backlink verification workflow with conservative link and anchor reporting. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo-backlinks/SKILL.md).
+Version 3.0.0 removes Moz and Keywords Everywhere. DataForSEO supplies paid scoring inputs. Bing covers registered properties, and Common Crawl provides domain-level metrics. [Verified source at `e878b34`](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-backlinks/SKILL.md).
 
 # Citations
 
-[1] [seo-backlinks source](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-backlinks/SKILL.md)
+[1] [seo-backlinks source](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-backlinks/SKILL.md)
 
 # Related
 

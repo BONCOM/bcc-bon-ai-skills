@@ -1,9 +1,9 @@
 ---
 type: Agent Skill
 title: seo-ahrefs
-description: "Ahrefs domain metrics, referring domains, backlinks, anchors, organic keywords, and Content Explorer results are the scope of this extension. It pairs paid Ahrefs evidence with `seo-backlinks` so cross-source discrepancies remain visible."
-resource: "https://github.com/AgriciDaniel/claude-seo/blob/main/extensions/ahrefs/skills/seo-ahrefs/SKILL.md"
-tags: [seo, installed]
+description: "Historical Ahrefs extension for domain metrics, referring domains, backlinks, anchors, and keywords. Claude SEO 3.0.0 retired this extension."
+resource: "https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/extensions/ahrefs/skills/seo-ahrefs/SKILL.md"
+tags: [seo, installed, retired-upstream]
 timestamp: 2026-11-20T00:00:00Z
 category: seo
 license: MIT
@@ -32,21 +32,19 @@ MIT
 
 # Trust notes
 
-Requires Node 18+, an Ahrefs API token, and the official `@ahrefs/mcp` server installed by the repository extension script. Calls paid, live Ahrefs services and does not work from the skill file alone.
+The historical extension requires Node.js 22+, an Ahrefs API token, and the official `@ahrefs/mcp` server. It calls paid Ahrefs services.
 
 # Install / update
 
-```text
-npx -y skills@1.5.18 add https://github.com/AgriciDaniel/claude-seo/tree/main/extensions/ahrefs/skills/seo-ahrefs --skill seo-ahrefs -g -a claude-code -y --copy
-```
+Existing installations can be compared with the historical source below. Review any retirement or replacement through the catalog.
 
 # Upstream revision
 
-Version 2.7.1 raises the required Node.js version to 22 for the Ahrefs MCP server. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/extensions/ahrefs/skills/seo-ahrefs/SKILL.md).
+Claude SEO 3.0.0 removed the Ahrefs extension. The installed files match the preserved historical snapshot. [Historical source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/extensions/ahrefs/skills/seo-ahrefs/SKILL.md). [Removal in Claude SEO 3.0.0](https://github.com/AgriciDaniel/claude-seo/commit/e878b34556f4938158c740868e9eb93a08ccff88).
 
 # Citations
 
-[1] [seo-ahrefs source](https://github.com/AgriciDaniel/claude-seo/blob/main/extensions/ahrefs/skills/seo-ahrefs/SKILL.md)
+[1] [seo-ahrefs source](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/extensions/ahrefs/skills/seo-ahrefs/SKILL.md)
 
 # Related
 

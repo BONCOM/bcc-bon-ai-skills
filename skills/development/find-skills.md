@@ -1,21 +1,21 @@
 ---
 type: Agent Skill
 title: find-skills
-description: "Discover and install agent skills from skills.sh when the user asks how to do X, whether a skill exists for X, or wants to extend agent capabilities. Searches the registry, checks install counts and source reputation, then offers install commands."
-resource: "https://github.com/vercel-labs/skills/blob/main/skills/find-skills/SKILL.md"
+description: "Find installable agent skills on skills.sh when the user asks for one. Review source reputation and install counts before suggesting install commands."
+resource: "https://github.com/vercel-labs/skills/blob/48f4d097ff5bf9692d28d728c345356aecf85c25/skills/find-skills/SKILL.md"
 tags: [development, installed, workflow]
 timestamp: 2026-07-16T00:00:00Z
 category: development
 group: Workflow and discovery
-license: Unspecified
+license: MIT
 available_in: Cursor, Claude Code, Codex and Antigravity
 ---
 
-Discover and install agent skills from the open skills ecosystem (skills.sh / `npx skills`) when the task might already exist as a packaged skill.
+Discover and install agent skills from the open skills ecosystem (skills.sh / `npx skills`) when the user asks for an installable skill.
 
 # When to use
 
-Use when the user asks "how do I do X", "find a skill for X", "is there a skill that can…", or wants to extend agent capabilities with an installable skill rather than inventing a one-off workflow.
+Use when the user asks to find or install a skill, asks whether one exists for a task, or asks to extend an agent with installable skills.
 
 # Installed at
 
@@ -29,7 +29,7 @@ Cursor, Claude Code, Codex and Antigravity
 
 # License
 
-Unspecified in the vercel-labs/skills source repository (no LICENSE file on the skill path). Treat as third-party; prefer official publishers when recommending installs.
+MIT. [Repository license](https://github.com/vercel-labs/skills/blob/589a5553fa12fdb489a2b551c3a289f4db7ad4c4/LICENSE).
 
 # Trust notes
 
@@ -47,6 +47,10 @@ npx -y skills@1.5.18 add vercel-labs/skills --skill find-skills -g -a claude-cod
 - Install playbook: [/playbooks/install-and-update.md](/playbooks/install-and-update.md)
 - Category index: [/skills/development/index.md](/skills/development/index.md)
 
+# Upstream revision
+
+Narrows discovery to explicit requests about installable skills. The installed copy retains the local `npx skills check` entry. [Verified source at `48f4d09`](https://github.com/vercel-labs/skills/blob/48f4d097ff5bf9692d28d728c345356aecf85c25/skills/find-skills/SKILL.md).
+
 # Citations
 
-[1] [find-skills source](https://github.com/vercel-labs/skills/blob/main/skills/find-skills/SKILL.md)
+[1] [find-skills source](https://github.com/vercel-labs/skills/blob/48f4d097ff5bf9692d28d728c345356aecf85c25/skills/find-skills/SKILL.md)

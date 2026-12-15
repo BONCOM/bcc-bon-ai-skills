@@ -51,9 +51,9 @@ One row per upstream GitHub repo. Expand a pack below for a short summary — fu
 
 | Repository | Skills | Last skill update | Repo activity |
 |---|---:|---|---|
-| [`AgriciDaniel/claude-seo`](https://github.com/AgriciDaniel/claude-seo) | 31 | 2026-11-14 | 2026-11-15 |
+| [`AgriciDaniel/claude-seo`](https://github.com/AgriciDaniel/claude-seo) | 31 | 2026-12-15 | 2026-12-15 |
 | [`obra/superpowers`](https://github.com/obra/superpowers) | 14 | 2026-11-03 | 2026-11-03 |
-| [`google/skills`](https://github.com/google/skills) | 10 | 2026-11-20 | 2026-11-20 |
+| [`google/skills`](https://github.com/google/skills) | 10 | 2026-12-14 | 2026-12-15 |
 | [`anthropics/skills`](https://github.com/anthropics/skills) | 7 | 2026-11-16 | 2026-11-16 |
 | [`better-auth/skills`](https://github.com/better-auth/skills) | 6 | 2026-09-01 | 2026-09-01 |
 | [`addyosmani/agent-skills`](https://github.com/addyosmani/agent-skills) | 5 | 2026-11-16 | 2026-11-18 |
@@ -66,7 +66,7 @@ One row per upstream GitHub repo. Expand a pack below for a short summary — fu
 | [`blader/humanizer`](https://github.com/blader/humanizer) | 1 | 2026-11-19 | 2026-11-19 |
 | [`BONCOM/bcc-bon-solutions-skills`](https://github.com/BONCOM/bcc-bon-solutions-skills) | 1 | 2026-11-18 | 2026-11-18 |
 | [`currents-dev/playwright-best-practices-skill`](https://github.com/currents-dev/playwright-best-practices-skill) | 1 | 2026-11-08 | 2026-11-08 |
-| [`fastapi/fastapi`](https://github.com/fastapi/fastapi) | 1 | 2026-11-18 | 2026-11-18 |
+| [`fastapi/fastapi`](https://github.com/fastapi/fastapi) | 1 | 2026-12-14 | 2026-12-15 |
 | [`firebase/agent-skills`](https://github.com/firebase/agent-skills) | 1 | 2026-11-03 | 2026-11-03 |
 | [`JuliusBrussee/caveman`](https://github.com/JuliusBrussee/caveman) | 1 | 2026-10-06 | 2026-10-08 |
 | [`mattpocock/skills`](https://github.com/mattpocock/skills) | 1 | 2026-10-06 | 2026-10-08 |
@@ -74,7 +74,7 @@ One row per upstream GitHub repo. Expand a pack below for a short summary — fu
 | [`microsoft/playwright-cli`](https://github.com/microsoft/playwright-cli) | 1 | 2026-11-18 | 2026-11-18 |
 | [`microsoft/skills`](https://github.com/microsoft/skills) | 1 | 2026-07-22 | 2026-09-21 |
 | [`paulnsorensen/skillz-that-grillz`](https://github.com/paulnsorensen/skillz-that-grillz) | 1 | 2026-09-28 | 2026-09-29 |
-| [`vercel-labs/skills`](https://github.com/vercel-labs/skills) | 1 | 2026-07-10 | 2026-09-18 |
+| [`vercel-labs/skills`](https://github.com/vercel-labs/skills) | 1 | 2026-12-15 | 2026-12-15 |
 | [`wshobson/agents`](https://github.com/wshobson/agents) | 1 | 2026-10-30 | 2026-11-05 |
 | [`emilkowalski/skills`](https://github.com/emilkowalski/skills) | 3 | 2026-11-13 | 2026-11-15 |
 | [`addyosmani/web-quality-skills`](https://github.com/addyosmani/web-quality-skills) | 1 | 2026-08-24 | 2026-08-24 |
@@ -84,23 +84,25 @@ One row per upstream GitHub repo. Expand a pack below for a short summary — fu
 | [`ayghri/i-have-adhd`](https://github.com/ayghri/i-have-adhd) | 1 | 2026-10-19 | 2026-12-10 |
 | [`nicobailon/visual-explainer`](https://github.com/nicobailon/visual-explainer) | 1 | 2026-11-25 | 2026-11-25 |
 | [`tt-a1i/archify`](https://github.com/tt-a1i/archify) | 1 | 2026-12-06 | 2026-12-14 |
-| [`Egonex-AI/Understand-Anything`](https://github.com/Egonex-AI/Understand-Anything) | 1 | 2026-12-08 | 2026-12-12 |
+| [`KnowifyLab/Understand-Anything`](https://github.com/KnowifyLab/Understand-Anything) | 1 | 2026-12-15 | 2026-12-15 |
 
 ### Skill inventory
 
 - [`i-have-adhd`](skills/development/i-have-adhd.md) from [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd).
 - [`visual-explainer`](skills/development/visual-explainer.md) from [nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer).
 - [`archify`](skills/development/archify.md) from [tt-a1i/archify](https://github.com/tt-a1i/archify).
-- [`understand`](skills/development/understand.md) from [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything).
+- [`understand`](skills/development/understand.md) from [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything).
 
 <details>
-<summary><a href="https://github.com/AgriciDaniel/claude-seo"><strong>AgriciDaniel/claude-seo</strong></a> · <strong>31</strong> skills · skills updated <code>2026-11-14</code> · repo <code>2026-11-15</code></summary>
+<summary><a href="https://github.com/AgriciDaniel/claude-seo"><strong>AgriciDaniel/claude-seo</strong></a> · <strong>31</strong> skills · skills updated <code>2026-12-15</code> · repo <code>2026-12-15</code></summary>
 
 Claude SEO suite for audits, content, technical SEO, local/maps, schema, sitemaps, AI-search (GEO), and vendor extensions.
 
-**Covers:** full-site audit, page analysis, technical SEO, content & briefs, schema, hreflang, images, local & maps, ecommerce, programmatic SEO, SXO/intent, FLOW planning, backlinks, Ahrefs/Bing/DataForSEO/Firecrawl/SE Ranking/Profound/Unlighthouse extensions
+**Covers:** full-site audit, page analysis, technical SEO, content & briefs, schema, hreflang, images, local & maps, ecommerce, programmatic SEO, SXO/intent, FLOW planning, backlinks, Bing/DataForSEO/Firecrawl/Unlighthouse integrations
 
 **Installed:** `seo`, `seo-ahrefs`, `seo-audit`, `seo-backlinks`, `seo-bing`, `seo-cluster`, `seo-competitor-pages`, `seo-content`, `seo-content-brief`, `seo-dataforseo`, `seo-drift`, `seo-ecommerce`, `seo-firecrawl`, `seo-flow`, `seo-geo`, `seo-google`, `seo-hreflang`, `seo-image-gen`, `seo-images`, `seo-local`, `seo-maps`, `seo-page`, `seo-plan`, `seo-profound`, `seo-programmatic`, `seo-schema`, `seo-seranking`, `seo-sitemap`, `seo-sxo`, `seo-technical`, `seo-unlighthouse`
+
+Claude SEO 3.0.0 retired the [Ahrefs](skills/seo/seo-ahrefs.md), [Profound](skills/seo/seo-profound.md), and [SE Ranking](skills/seo/seo-seranking.md) extensions. The inventory records the historical installations.
 
 </details>
 
@@ -118,7 +120,7 @@ End-to-end agentic engineering process: design → plan → TDD → implement �
 </details>
 
 <details>
-<summary><a href="https://github.com/google/skills"><strong>google/skills</strong></a> · <strong>10</strong> skills · skills updated <code>2026-11-20</code> · repo <code>2026-11-20</code></summary>
+<summary><a href="https://github.com/google/skills"><strong>google/skills</strong></a> · <strong>10</strong> skills · skills updated <code>2026-12-14</code> · repo <code>2026-12-15</code></summary>
 
 Google Cloud product skills for common Boncom cloud work.
 
@@ -261,7 +263,7 @@ Deep Playwright test design and maintenance.
 </details>
 
 <details>
-<summary><a href="https://github.com/fastapi/fastapi"><strong>fastapi/fastapi</strong></a> · <strong>1</strong> skill · skills updated <code>2026-11-18</code> · repo <code>2026-11-18</code></summary>
+<summary><a href="https://github.com/fastapi/fastapi"><strong>fastapi/fastapi</strong></a> · <strong>1</strong> skill · skills updated <code>2026-12-14</code> · repo <code>2026-12-15</code></summary>
 
 Current FastAPI conventions for APIs and review.
 
@@ -351,7 +353,7 @@ Day-to-day GitHub work through the gh CLI.
 </details>
 
 <details>
-<summary><a href="https://github.com/vercel-labs/skills"><strong>vercel-labs/skills</strong></a> · <strong>1</strong> skill · skills updated <code>2026-07-10</code> · repo <code>2026-09-18</code></summary>
+<summary><a href="https://github.com/vercel-labs/skills"><strong>vercel-labs/skills</strong></a> · <strong>1</strong> skill · skills updated <code>2026-12-15</code> · repo <code>2026-12-15</code></summary>
 
 Discover and install skills from the skills.sh ecosystem.
 

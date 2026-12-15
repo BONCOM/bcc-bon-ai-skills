@@ -2,7 +2,7 @@
 type: Agent Skill
 title: seo-geo
 description: "AI Overviews, ChatGPT search, Perplexity, and similar answer surfaces are the focus of this visibility review. It checks crawler access, brand mentions, `llms.txt`, passage citability, and platform signals while treating Google's GEO guidance as ordinary SEO fundamentals where the primary source say"
-resource: "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-geo/SKILL.md"
+resource: "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-geo/SKILL.md"
 tags: [seo, installed]
 timestamp: 2026-11-20T00:00:00Z
 category: seo
@@ -42,11 +42,11 @@ Fetches the audited site, robots files, and public documentation; optional brand
 
 # Upstream revision
 
-Links citation-oriented product comparisons to the catalogued ecommerce workflow. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo-geo/SKILL.md).
+Version 3.0.0 reserves live assistant visibility labels and scored results for measured DataForSEO outputs. WebSearch supports qualitative checks. [Verified source at `e878b34`](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-geo/SKILL.md).
 
 # Citations
 
-[1] [seo-geo source](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-geo/SKILL.md)
+[1] [seo-geo source](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-geo/SKILL.md)
 
 # Related
 

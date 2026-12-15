@@ -2,7 +2,7 @@
 type: Agent Skill
 title: seo-audit
 description: "A full-site health check belongs here rather than in the single-page skill. The audit crawls up to 500 pages, detects the business type, selects always-on and conditional specialists, calculates a health score, and returns a prioritized action plan."
-resource: "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-audit/SKILL.md"
+resource: "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-audit/SKILL.md"
 tags: [seo, installed]
 timestamp: 2026-11-20T00:00:00Z
 category: seo
@@ -32,7 +32,7 @@ MIT
 
 # Trust notes
 
-Fetches and crawls the target site with shared Python scripts and may dispatch up to 15 specialists. Conditional checks can use Google, Moz, Bing, DataForSEO, Common Crawl, stored drift baselines, and local report files when configured. v2.6.1 (2026-11-14): headless Chromium runs sandboxed wherever the host allows it; when it cannot, the report says once that the page was rendered without the sandbox, and the agent never sets the sandbox override variables itself. v2.6.2 (2026-11-14) can crawl a Shopify store you administer with a Crawler Access signature from `.shopify-env`, and lists every algorithm update in the window (`--limit 0`).
+Fetches and crawls the target site with shared Python scripts and may dispatch up to 15 specialists. Conditional checks can use Google, Bing, DataForSEO, Common Crawl, stored drift baselines, and local report files when configured. v2.6.1 (2026-11-14): headless Chromium runs sandboxed wherever the host allows it; when it cannot, the report says once that the page was rendered without the sandbox, and the agent never sets the sandbox override variables itself. v2.6.2 (2026-11-14) can crawl a Shopify store you administer with a Crawler Access signature from `.shopify-env`, and lists every algorithm update in the window (`--limit 0`).
 
 # Install / update
 
@@ -42,11 +42,11 @@ Fetches and crawls the target site with shared Python scripts and may dispatch u
 
 # Upstream revision
 
-Slows or stops parallel requests after bot challenges, treats gated schema as unverified, and separates missing image alt text by image purpose. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo-audit/SKILL.md).
+Version 3.0.0 validates numeric keyword metrics against a list of measured sources. WebSearch visibility checks use a proxy label. [Verified source at `e878b34`](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-audit/SKILL.md).
 
 # Citations
 
-[1] [seo-audit source](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-audit/SKILL.md)
+[1] [seo-audit source](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-audit/SKILL.md)
 
 # Related
 

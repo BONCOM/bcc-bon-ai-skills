@@ -2,7 +2,7 @@
 type: Agent Skill
 title: seo-bing
 description: "Bing Webmaster link data, Microsoft Copilot citation eligibility, and IndexNow submission to participating search engines are this extension's focus. It deliberately does not describe IndexNow as a Google indexing mechanism."
-resource: "https://github.com/AgriciDaniel/claude-seo/blob/main/extensions/bing-webmaster/skills/seo-bing/SKILL.md"
+resource: "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/extensions/bing-webmaster/skills/seo-bing/SKILL.md"
 tags: [seo, installed]
 timestamp: 2026-11-20T00:00:00Z
 category: seo
@@ -42,11 +42,11 @@ npx -y skills@1.5.18 add https://github.com/AgriciDaniel/claude-seo/tree/main/ex
 
 # Upstream revision
 
-Version 2.7.1 documents profile-based Bing Webmaster Tools configuration and environment overrides. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/extensions/bing-webmaster/skills/seo-bing/SKILL.md).
+Version 3.0.0 routes competitor comparisons to DataForSEO and keeps Bing Webmaster data scoped to verified properties. [Verified source at `e878b34`](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/extensions/bing-webmaster/skills/seo-bing/SKILL.md).
 
 # Citations
 
-[1] [seo-bing source](https://github.com/AgriciDaniel/claude-seo/blob/main/extensions/bing-webmaster/skills/seo-bing/SKILL.md)
+[1] [seo-bing source](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/extensions/bing-webmaster/skills/seo-bing/SKILL.md)
 
 # Related
 

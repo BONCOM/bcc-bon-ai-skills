@@ -2,7 +2,7 @@
 type: Agent Skill
 title: gcloud
 description: "Read this before any `gcloud` command for resource discovery, configuration queries, or troubleshooting. Mandates `gcloud help <leaf_command>` validation before proposing or running any command or plan (parent-group help doesn't count, web search is forbidden as a syntax fallback), plus explicit project and location values, reduced output, and a denylist for destructive IAM, deletion, billing, and KMS operations."
-resource: "https://github.com/google/skills/blob/main/skills/cloud/gcloud/SKILL.md"
+resource: "https://github.com/google/skills/blob/0aa88eec8414cb37cf3fd7c55cf699bbe277b559/skills/cloud/gcloud/SKILL.md"
 tags: [development, installed, google-cloud]
 timestamp: 2026-11-12T00:00:00Z
 category: development
@@ -43,11 +43,11 @@ Instruction-only, but later use operates the authenticated Google Cloud CLI agai
 
 # Upstream revision
 
-Adds Google publisher metadata and refreshes the skill version. [Verified source at `72f5522`](https://github.com/google/skills/blob/72f55229d7eab28c4b0cfdee983396e6e9e0bc0d/skills/cloud/gcloud/SKILL.md).
+Version 1.0.6 updates Google Cloud CLI installation, authentication, and scripting links from `.md.txt` to `.md`. [Verified source at `0aa88ee`](https://github.com/google/skills/blob/0aa88eec8414cb37cf3fd7c55cf699bbe277b559/skills/cloud/gcloud/SKILL.md).
 
 # Citations
 
-[1] [gcloud source](https://github.com/google/skills/blob/main/skills/cloud/gcloud/SKILL.md)
+[1] [gcloud source](https://github.com/google/skills/blob/0aa88eec8414cb37cf3fd7c55cf699bbe277b559/skills/cloud/gcloud/SKILL.md)
 
 # Related
 

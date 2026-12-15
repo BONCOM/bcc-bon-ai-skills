@@ -2,7 +2,7 @@
 type: Agent Skill
 title: seo-sitemap
 description: "XML sitemap validation and generation share this workflow. It checks protocol limits, status codes, canonical and noindex conflicts, `lastmod`, robots references, redirects, and missing crawled pages, and can generate a split sitemap plan."
-resource: "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-sitemap/SKILL.md"
+resource: "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-sitemap/SKILL.md"
 tags: [seo, installed]
 timestamp: 2026-11-20T00:00:00Z
 category: seo
@@ -42,11 +42,11 @@ Fetches sitemap files and sampled URLs and may crawl the site for comparison. Ge
 
 # Upstream revision
 
-Version 2.7.1 clarifies sitemap coverage and page URL totals. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo-sitemap/SKILL.md).
+The 3.0.0 release updates the version in the skill front matter. [Verified source at `e878b34`](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-sitemap/SKILL.md).
 
 # Citations
 
-[1] [seo-sitemap source](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-sitemap/SKILL.md)
+[1] [seo-sitemap source](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-sitemap/SKILL.md)
 
 # Related
 

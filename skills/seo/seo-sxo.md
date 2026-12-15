@@ -2,7 +2,7 @@
 type: Agent Skill
 title: seo-sxo
 description: "A technically sound page can still target the wrong intent or page type; this skill tests that mismatch. It reads the SERP backward, derives user stories from ranked results, scores the page through several personas, and can produce a wireframe tied to observed intent."
-resource: "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-sxo/SKILL.md"
+resource: "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-sxo/SKILL.md"
 tags: [seo, installed]
 timestamp: 2026-11-20T00:00:00Z
 category: seo
@@ -42,11 +42,11 @@ Fetches the target page and needs live Google SERP evidence, either through avai
 
 # Upstream revision
 
-Version 2.7.1 includes the search-experience review and intent-routing guidance. [Verified source at `ab9fe9f`](https://github.com/AgriciDaniel/claude-seo/blob/ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6/skills/seo-sxo/SKILL.md).
+The 3.0.0 release updates the version in the skill front matter. [Verified source at `e878b34`](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-sxo/SKILL.md).
 
 # Citations
 
-[1] [seo-sxo source](https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo-sxo/SKILL.md)
+[1] [seo-sxo source](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-sxo/SKILL.md)
 
 # Related
 

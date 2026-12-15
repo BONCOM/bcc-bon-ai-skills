@@ -2,7 +2,7 @@
 type: Agent Skill
 title: google-cloud-recipe-auth
 description: "Google Cloud identity choices for a developer, local script, workload, or cross-cloud service are handled here. The skill separates authentication from authorization, prefers ADC, attached identities, impersonation, and short-lived credentials, and avoids defaulting to service-account keys."
-resource: "https://github.com/google/skills/blob/main/skills/cloud/google-cloud-recipe-auth/SKILL.md"
+resource: "https://github.com/google/skills/blob/0aa88eec8414cb37cf3fd7c55cf699bbe277b559/skills/cloud/google-cloud-recipe-auth/SKILL.md"
 tags: [development, installed, google-cloud]
 timestamp: 2026-11-20T00:00:00Z
 category: development
@@ -43,11 +43,11 @@ Instruction-only with no credential reader. Its documented `gcloud auth` and ADC
 
 # Upstream revision
 
-Adds Google publisher metadata and refreshes the skill version. [Verified source at `72f5522`](https://github.com/google/skills/blob/72f55229d7eab28c4b0cfdee983396e6e9e0bc0d/skills/cloud/google-cloud-recipe-auth/SKILL.md).
+Version 1.0.5 updates IAM and authentication links from `.md.txt` to `.md`. [Verified source at `0aa88ee`](https://github.com/google/skills/blob/0aa88eec8414cb37cf3fd7c55cf699bbe277b559/skills/cloud/google-cloud-recipe-auth/SKILL.md).
 
 # Citations
 
-[1] [google-cloud-recipe-auth source](https://github.com/google/skills/blob/main/skills/cloud/google-cloud-recipe-auth/SKILL.md)
+[1] [google-cloud-recipe-auth source](https://github.com/google/skills/blob/0aa88eec8414cb37cf3fd7c55cf699bbe277b559/skills/cloud/google-cloud-recipe-auth/SKILL.md)
 
 # Related
 
