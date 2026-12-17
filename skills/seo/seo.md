@@ -2,7 +2,7 @@
 type: Agent Skill
 title: seo
 description: "Start here when an SEO request spans several disciplines or the right specialist is unclear. The skill detects the business type, routes work to installed specialists, and combines technical, content, schema, image, local, AI-search, and performance findings."
-resource: "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo/SKILL.md"
+resource: "https://github.com/AgriciDaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo/SKILL.md"
 tags: [seo, installed]
 timestamp: 2026-11-20T00:00:00Z
 category: seo
@@ -42,11 +42,11 @@ The standalone skill folder contains instructions and references. Workflows that
 
 # Upstream revision
 
-Version 3.0.0 keeps Bing Webmaster and Common Crawl in backlink routing and uses DataForSEO for paid data. It removes commands for retired vendor integrations. [Verified source at `e878b34`](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo/SKILL.md).
+The Maps API and geo-grid references use the current DataForSEO overall request ceiling and call out endpoint-specific limits. [Verified source at `f599db7`](https://github.com/AgriciDaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo/SKILL.md).
 
 # Citations
 
-[1] [seo source](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo/SKILL.md)
+[1] [seo source](https://github.com/AgriciDaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo/SKILL.md)
 
 # Related
 

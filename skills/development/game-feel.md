@@ -2,7 +2,7 @@
 type: Agent Skill
 title: game-feel
 description: "Tune action feedback and test overlapping hits, input during hit-stop, scene transitions, and reduced-motion settings."
-resource: "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/6ca41c9734d9cceac8fd87092523d89d8dbe9793/skills/disciplines/game-feel/SKILL.md"
+resource: "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/b845dddaeff22f9d6ba3ff69d383bd9b4de4b47e/skills/disciplines/game-feel/SKILL.md"
 tags: [development, installed, game-ux]
 timestamp: 2026-12-14T17:05:19Z
 category: development
@@ -36,9 +36,9 @@ ln -s ~/.claude/skills/game-feel ~/.gemini/config/skills/game-feel  # First inst
 
 # Upstream revision
 
-Updates the Godot and Unity recipes for overlapping hit-stop effects, camera shake and cleanup when leaving a scene. Validation now checks input during a freeze and readability with sound and motion reduced. [Verified source at `6ca41c9`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/6ca41c9734d9cceac8fd87092523d89d8dbe9793/skills/disciplines/game-feel/SKILL.md).
+Organizes feedback by event tier and adds measurable checks for overlapping hit-stop, scene changes, and reduced-motion settings. [Verified source at `b845ddd`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/b845dddaeff22f9d6ba3ff69d383bd9b4de4b47e/skills/disciplines/game-feel/SKILL.md).
 
 # Sources
 
-- [Upstream SKILL.md](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/6ca41c9734d9cceac8fd87092523d89d8dbe9793/skills/disciplines/game-feel/SKILL.md)
+- [Upstream SKILL.md](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/b845dddaeff22f9d6ba3ff69d383bd9b4de4b47e/skills/disciplines/game-feel/SKILL.md)
 - [Routing playbook](/playbooks/agent-selection.md)

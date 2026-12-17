@@ -2,7 +2,7 @@
 type: Agent Skill
 title: game-ui-ux
 description: "Design and verify game HUDs, menus, controls, and pause overlays. Check controller focus, safe areas after rotation, touch targets, and readability."
-resource: "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/6ca41c9734d9cceac8fd87092523d89d8dbe9793/skills/disciplines/game-ui-ux/SKILL.md"
+resource: "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/a7b03e9c1e58e192f8154dc1e12d960568842ffe/skills/disciplines/game-ui-ux/SKILL.md"
 tags: [development, installed, game-ux]
 timestamp: 2026-12-14T17:05:19Z
 category: development
@@ -36,9 +36,9 @@ ln -s ~/.claude/skills/game-ui-ux ~/.gemini/config/skills/game-ui-ux  # First in
 
 # Upstream revision
 
-Refreshes Godot 4.7–4.8 examples for window and safe-area changes, modal focus restoration and menu-stack input. Adds checks for rotation and controller navigation on target hardware. [Verified source at `6ca41c9`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/6ca41c9734d9cceac8fd87092523d89d8dbe9793/skills/disciplines/game-ui-ux/SKILL.md).
+Updates the Unity Input System reference and records that Unity 6.7 LTS ships it with the editor. [Verified source at `a7b03e9`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/a7b03e9c1e58e192f8154dc1e12d960568842ffe/skills/disciplines/game-ui-ux/SKILL.md).
 
 # Sources
 
-- [Upstream SKILL.md](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/6ca41c9734d9cceac8fd87092523d89d8dbe9793/skills/disciplines/game-ui-ux/SKILL.md)
+- [Upstream SKILL.md](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/a7b03e9c1e58e192f8154dc1e12d960568842ffe/skills/disciplines/game-ui-ux/SKILL.md)
 - [Routing playbook](/playbooks/agent-selection.md)

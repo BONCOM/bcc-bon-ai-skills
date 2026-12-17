@@ -2,7 +2,7 @@
 type: Agent Skill
 title: seo-dataforseo
 description: "Live SERPs, keyword volume and intent, backlinks, business listings, competitor data, image results, and measured AI mentions come from this extension. It routes among the DataForSEO MCP modules and labels the returned evidence as live vendor data."
-resource: "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-dataforseo/SKILL.md"
+resource: "https://github.com/AgriciDaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-dataforseo/SKILL.md"
 tags: [seo, installed]
 timestamp: 2026-11-20T00:00:00Z
 category: seo
@@ -42,11 +42,11 @@ Requires the DataForSEO extension, MCP server, and paid credentials. Its 79+ too
 
 # Upstream revision
 
-The 3.0.0 release updates the version in the skill front matter. [Verified source at `e878b34`](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-dataforseo/SKILL.md).
+The cost reference records announced Google Organic SERP and AI Keyword Search Volume pricing changes and explains the billable extra results page. The separate cost-estimator script in the upstream runtime also changed. [Runtime change](https://github.com/AgriciDaniel/claude-seo/commit/f599db7b1f4dbc3208ae0991792fc4b52181290a). [Verified source at `f599db7`](https://github.com/AgriciDaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-dataforseo/SKILL.md).
 
 # Citations
 
-[1] [seo-dataforseo source](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-dataforseo/SKILL.md)
+[1] [seo-dataforseo source](https://github.com/AgriciDaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-dataforseo/SKILL.md)
 
 # Related
 

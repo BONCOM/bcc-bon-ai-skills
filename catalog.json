@@ -112,7 +112,7 @@
       "Antigravity"
     ],
     "path": "skills/development/break-ui.md",
-    "resource": "https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/break-ui/SKILL.md"
+    "resource": "https://github.com/emilkowalski/skills/blob/d7c60cc8e0dc39d0ac3109cb31cbb6dacd177a5d/skills/break-ui/SKILL.md"
   },
   {
     "name": "caveman",
@@ -177,7 +177,7 @@
       "Antigravity"
     ],
     "path": "skills/development/cloud-run-basics.md",
-    "resource": "https://github.com/google/skills/blob/main/skills/cloud/cloud-run-basics/SKILL.md"
+    "resource": "https://github.com/google/skills/blob/f93ce4bb285920392bd755ac86daf7f98c4742a9/skills/cloud/cloud-run-basics/SKILL.md"
   },
   {
     "name": "code-simplifier",
@@ -252,7 +252,7 @@
       "Antigravity"
     ],
     "path": "skills/development/fastapi.md",
-    "resource": "https://github.com/fastapi/fastapi/blob/ca545f03482dbe765086e35dca4a291f2bc968c3/fastapi/.agents/skills/fastapi/SKILL.md"
+    "resource": "https://github.com/fastapi/fastapi/blob/7fbe3b6092436b61ea4bac2d3e5dd7948d27b35c/fastapi/.agents/skills/fastapi/SKILL.md"
   },
   {
     "name": "find-skills",
@@ -317,7 +317,7 @@
       "Antigravity"
     ],
     "path": "skills/development/game-feel.md",
-    "resource": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/6ca41c9734d9cceac8fd87092523d89d8dbe9793/skills/disciplines/game-feel/SKILL.md"
+    "resource": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/b845dddaeff22f9d6ba3ff69d383bd9b4de4b47e/skills/disciplines/game-feel/SKILL.md"
   },
   {
     "name": "game-ui-ux",
@@ -330,7 +330,7 @@
       "Antigravity"
     ],
     "path": "skills/development/game-ui-ux.md",
-    "resource": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/6ca41c9734d9cceac8fd87092523d89d8dbe9793/skills/disciplines/game-ui-ux/SKILL.md"
+    "resource": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/a7b03e9c1e58e192f8154dc1e12d960568842ffe/skills/disciplines/game-ui-ux/SKILL.md"
   },
   {
     "name": "gcloud",
@@ -408,7 +408,7 @@
       "Antigravity"
     ],
     "path": "skills/development/google-cloud-solution-architecture.md",
-    "resource": "https://github.com/google/skills/blob/main/skills/cloud/google-cloud-solution-architecture/SKILL.md"
+    "resource": "https://github.com/google/skills/blob/a971ccc41adbc0dba995820afeaf496b32fb3087/skills/cloud/google-cloud-solution-architecture/SKILL.md"
   },
   {
     "name": "google-cloud-waf-operational-excellence",
@@ -665,7 +665,7 @@
       "Claude Code"
     ],
     "path": "skills/development/skill-creator.md",
-    "resource": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/skill-creator"
+    "resource": "https://github.com/anthropics/claude-plugins-official/tree/03ee161f621d745fa84a4b88e935cebdbf446fd3/plugins/skill-creator"
   },
   {
     "name": "stripe-webhooks",
@@ -743,7 +743,7 @@
       "Antigravity"
     ],
     "path": "skills/development/understand.md",
-    "resource": "https://github.com/KnowifyLab/Understand-Anything/blob/29766a15babc59961b7a81fd2f1edccefe524268/understand-anything-plugin/skills/understand/SKILL.md"
+    "resource": "https://github.com/KnowifyLab/Understand-Anything/blob/466f3e9bbb6355dc66330541c0924bce1665265a/understand-anything-plugin/skills/understand/SKILL.md"
   },
   {
     "name": "vercel-composition-patterns",
@@ -951,7 +951,7 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-dataforseo.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-dataforseo/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-dataforseo/SKILL.md"
   },
   {
     "name": "seo-drift",
@@ -977,7 +977,7 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo-ecommerce.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-ecommerce/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-ecommerce/SKILL.md"
   },
   {
     "name": "seo-firecrawl",
@@ -1237,7 +1237,7 @@
       "Antigravity"
     ],
     "path": "skills/seo/seo.md",
-    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo/SKILL.md"
+    "resource": "https://github.com/AgriciDaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo/SKILL.md"
   },
   {
     "name": "brainstorming",

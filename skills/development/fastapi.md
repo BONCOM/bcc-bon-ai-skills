@@ -2,7 +2,7 @@
 type: Agent Skill
 title: fastapi
 description: "FastAPI implementation and review work should consult this skill for routes, Pydantic models, dependencies, response models, SSE, byte streams, and bundled frontend delivery. It points to current framework conventions such as `Annotated` dependencies and return-type response schemas rather than olde"
-resource: "https://github.com/fastapi/fastapi/blob/ca545f03482dbe765086e35dca4a291f2bc968c3/fastapi/.agents/skills/fastapi/SKILL.md"
+resource: "https://github.com/fastapi/fastapi/blob/7fbe3b6092436b61ea4bac2d3e5dd7948d27b35c/fastapi/.agents/skills/fastapi/SKILL.md"
 tags: [development, installed, development-quality]
 timestamp: 2026-11-20T00:00:00Z
 category: development
@@ -43,11 +43,11 @@ Instruction and reference files only; no bundled executable scripts. Examples ru
 
 # Upstream revision
 
-Adds an upgrade guide for Annotated dependencies, Pydantic v2, HTTPX2, FastAPI CLI startup, and native OpenTelemetry. The references also cover built frontends, request limits, and lifespan dependencies. [Verified source at `ca545f0`](https://github.com/fastapi/fastapi/blob/ca545f03482dbe765086e35dca4a291f2bc968c3/fastapi/.agents/skills/fastapi/SKILL.md).
+Recommends the standard package extras and a module-level application object by default. The Cloud reference routes users to the dedicated FastAPI Cloud skill when available. [Verified source at `7fbe3b6`](https://github.com/fastapi/fastapi/blob/7fbe3b6092436b61ea4bac2d3e5dd7948d27b35c/fastapi/.agents/skills/fastapi/SKILL.md).
 
 # Citations
 
-[1] [fastapi source](https://github.com/fastapi/fastapi/blob/ca545f03482dbe765086e35dca4a291f2bc968c3/fastapi/.agents/skills/fastapi/SKILL.md)
+[1] [fastapi source](https://github.com/fastapi/fastapi/blob/7fbe3b6092436b61ea4bac2d3e5dd7948d27b35c/fastapi/.agents/skills/fastapi/SKILL.md)
 
 # Related
 

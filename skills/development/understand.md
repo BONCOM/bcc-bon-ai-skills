@@ -2,7 +2,7 @@
 type: Agent Skill
 title: understand
 description: "Map a codebase into a searchable knowledge graph and explore its structure in a local dashboard."
-resource: "https://github.com/KnowifyLab/Understand-Anything/blob/29766a15babc59961b7a81fd2f1edccefe524268/understand-anything-plugin/skills/understand/SKILL.md"
+resource: "https://github.com/KnowifyLab/Understand-Anything/blob/466f3e9bbb6355dc66330541c0924bce1665265a/understand-anything-plugin/skills/understand/SKILL.md"
 tags: [development, installed]
 timestamp: 2026-12-14T02:42:20Z
 category: development
@@ -29,7 +29,7 @@ The shared checkout contains the Node and Python helpers, analyzers, and dashboa
 
 # Install and update
 
-The bundle also installs `understand-chat`, `understand-dashboard`, `understand-diff`, `understand-domain`, `understand-explain`, `understand-figma`, `understand-knowledge`, and `understand-onboard`. For an update, fast-forward the existing checkout after reviewing upstream changes, then use the repository root lockfile to reinstall dependencies and rebuild the core and dashboard. Use Node.js 22 or newer and Corepack.
+The bundle also installs `understand-chat`, `understand-dashboard`, `understand-diff`, `understand-domain`, `understand-explain`, `understand-figma`, `understand-knowledge`, and `understand-onboard`. For an update, fast-forward the existing checkout after reviewing upstream changes, then use the repository root lockfile to reinstall dependencies and rebuild the core, skill runtime, and dashboard. Use Node.js 22 or newer and Corepack.
 
 ```bash
 git clone https://github.com/KnowifyLab/Understand-Anything.git ~/.understand-anything/repo
@@ -37,6 +37,7 @@ plugin_dir="$HOME/.understand-anything/repo/understand-anything-plugin"
 (cd "$plugin_dir/.." &&
   corepack pnpm install --frozen-lockfile &&
   corepack pnpm --filter @understand-anything/core build &&
+  corepack pnpm --filter @understand-anything/skill build &&
   corepack pnpm --filter @understand-anything/dashboard build)
 mkdir -p ~/.agents/skills ~/.claude/skills ~/.gemini/config/skills
 for name in understand understand-chat understand-dashboard understand-diff understand-domain understand-explain understand-figma understand-knowledge understand-onboard; do
@@ -53,10 +54,10 @@ done
 
 # Upstream revision
 
-Version 2.10.0 validates full and incremental graph coverage, records partial analysis, and journals local graph writes so interrupted writes can recover. The existing standalone links use the rebuilt core and dashboard. [Verified source at `29766a1`](https://github.com/KnowifyLab/Understand-Anything/blob/29766a15babc59961b7a81fd2f1edccefe524268/understand-anything-plugin/skills/understand/SKILL.md).
+Version 2.10.7 adds a shared local graph query command, prepares batches with reusable workers, and improves parser coverage and incremental relationship recovery. The core, skill runtime, and dashboard were rebuilt. [Verified source at `466f3e9`](https://github.com/KnowifyLab/Understand-Anything/blob/466f3e9bbb6355dc66330541c0924bce1665265a/understand-anything-plugin/skills/understand/SKILL.md).
 
 # Sources
 
-[Installed source at `29766a1`](https://github.com/KnowifyLab/Understand-Anything/blob/29766a15babc59961b7a81fd2f1edccefe524268/understand-anything-plugin/skills/understand/SKILL.md)
+[Installed source at `466f3e9`](https://github.com/KnowifyLab/Understand-Anything/blob/466f3e9bbb6355dc66330541c0924bce1665265a/understand-anything-plugin/skills/understand/SKILL.md)
 
 [Repository transfer](https://github.com/KnowifyLab/Understand-Anything/commit/9de7fe23a3dd1a4ddd645f7f0d654cefb9004cd9)

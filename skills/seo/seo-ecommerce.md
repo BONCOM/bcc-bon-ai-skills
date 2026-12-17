@@ -2,7 +2,7 @@
 type: Agent Skill
 title: seo-ecommerce
 description: "Product-page SEO, Product schema, marketplace visibility, pricing comparisons, and Shopping or Amazon keyword gaps are handled here. The base mode audits the page directly; richer market analysis is added only when the DataForSEO Merchant API is available."
-resource: "https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-ecommerce/SKILL.md"
+resource: "https://github.com/AgriciDaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-ecommerce/SKILL.md"
 tags: [seo, installed]
 timestamp: 2026-11-20T00:00:00Z
 category: seo
@@ -42,11 +42,11 @@ Base checks fetch product pages and validate markup. Shopping, Amazon, pricing, 
 
 # Upstream revision
 
-The 3.0.0 release updates the version in the skill front matter. [Verified source at `e878b34`](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-ecommerce/SKILL.md).
+The marketplace reference distinguishes the overall DataForSEO request limit from the limit on tasks in a Standard POST request. [Verified source at `f599db7`](https://github.com/AgriciDaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-ecommerce/SKILL.md).
 
 # Citations
 
-[1] [seo-ecommerce source](https://github.com/AgriciDaniel/claude-seo/blob/e878b34556f4938158c740868e9eb93a08ccff88/skills/seo-ecommerce/SKILL.md)
+[1] [seo-ecommerce source](https://github.com/AgriciDaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-ecommerce/SKILL.md)
 
 # Related
 

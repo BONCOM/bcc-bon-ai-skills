@@ -2,7 +2,7 @@
 type: Agent Skill
 title: cloud-run-basics
 description: "Cloud Run services, finite jobs, and always-on worker pools each have a different lifecycle, which this skill makes explicit. It explains which resource type fits the workload and provides `gcloud` flows for image and source deployments rather than treating every container as an HTTP service."
-resource: "https://github.com/google/skills/blob/main/skills/cloud/cloud-run-basics/SKILL.md"
+resource: "https://github.com/google/skills/blob/f93ce4bb285920392bd755ac86daf7f98c4742a9/skills/cloud/cloud-run-basics/SKILL.md"
 tags: [development, installed, google-cloud]
 timestamp: 2026-10-19T00:00:00Z
 category: development
@@ -43,11 +43,11 @@ Instruction-only; commands use authenticated `gcloud`, enable APIs, build images
 
 # Upstream revision
 
-Expands the guidance on instance lifecycle, outbound IP isolation, Direct VPC ingress, sidecars, and client libraries. [Verified source at `72f5522`](https://github.com/google/skills/blob/72f55229d7eab28c4b0cfdee983396e6e9e0bc0d/skills/cloud/cloud-run-basics/SKILL.md).
+Version 1.2.1 adds Cloud Run instances to the resource overview and covers supported regions and persistent storage for singleton containers. [Verified source at `f93ce4b`](https://github.com/google/skills/blob/f93ce4bb285920392bd755ac86daf7f98c4742a9/skills/cloud/cloud-run-basics/SKILL.md).
 
 # Citations
 
-[1] [cloud-run-basics source](https://github.com/google/skills/blob/main/skills/cloud/cloud-run-basics/SKILL.md)
+[1] [cloud-run-basics source](https://github.com/google/skills/blob/f93ce4bb285920392bd755ac86daf7f98c4742a9/skills/cloud/cloud-run-basics/SKILL.md)
 
 # Related
 

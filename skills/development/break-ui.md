@@ -2,7 +2,7 @@
 type: Agent Skill
 title: break-ui
 description: "Stress-test tables, forms, and content-heavy screens with realistic data at schema limits. Check long names, translated labels, empty lists, and large datasets through the existing data boundary."
-resource: "https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/break-ui/SKILL.md"
+resource: "https://github.com/emilkowalski/skills/blob/d7c60cc8e0dc39d0ac3109cb31cbb6dacd177a5d/skills/break-ui/SKILL.md"
 tags: [development, installed, frontend-and-ui]
 timestamp: 2026-11-20T14:45:10-07:00
 category: development
@@ -25,7 +25,7 @@ Stress-test tables, forms, and content-heavy screens with realistic data at sche
 
 Markdown and a fixture catalog. Use synthetic inputs in local fixtures or tests. The upstream preview toggle, if used, belongs in development.
 
-License MIT. Installed files match the reviewed upstream revision `64eb3deb9a`.
+License MIT. The installed files include the fixture catalog and companion guides.
 
 # Install or update
 
@@ -36,9 +36,9 @@ ln -s ~/.claude/skills/break-ui ~/.gemini/config/skills/break-ui  # First instal
 
 # Upstream revision
 
-Adds a link to the skill’s companion page on aiforui.dev. [Verified source at `8660ace`](https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/break-ui/SKILL.md).
+The fixture catalog now spells out a multi-code-point emoji with Unicode escapes so it can be reproduced reliably. [Verified source at `d7c60cc`](https://github.com/emilkowalski/skills/blob/d7c60cc8e0dc39d0ac3109cb31cbb6dacd177a5d/skills/break-ui/SKILL.md).
 
 # Sources
 
-- [Upstream SKILL.md](https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/break-ui/SKILL.md)
+- [Upstream SKILL.md](https://github.com/emilkowalski/skills/blob/d7c60cc8e0dc39d0ac3109cb31cbb6dacd177a5d/skills/break-ui/SKILL.md)
 - [Routing playbook](/playbooks/agent-selection.md)

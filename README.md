@@ -19,7 +19,7 @@ timestamp: 2026-12-13T19:44:35-07:00
 
 **Maintained by [Rishi Ramesh](https://github.com/rrishi0309)**
 
-`Last updated: 2026-12-13 19:44:35 MST`
+`Last updated: 2026-12-17`
 
 </div>
 
@@ -51,14 +51,14 @@ One row per upstream GitHub repo. Expand a pack below for a short summary — fu
 
 | Repository | Skills | Last skill update | Repo activity |
 |---|---:|---|---|
-| [`AgriciDaniel/claude-seo`](https://github.com/AgriciDaniel/claude-seo) | 31 | 2026-12-15 | 2026-12-15 |
+| [`AgriciDaniel/claude-seo`](https://github.com/AgriciDaniel/claude-seo) | 31 | 2026-12-16 | 2026-12-16 |
 | [`obra/superpowers`](https://github.com/obra/superpowers) | 14 | 2026-11-03 | 2026-11-03 |
-| [`google/skills`](https://github.com/google/skills) | 10 | 2026-12-14 | 2026-12-15 |
+| [`google/skills`](https://github.com/google/skills) | 10 | 2026-12-15 | 2026-12-17 |
 | [`anthropics/skills`](https://github.com/anthropics/skills) | 7 | 2026-11-16 | 2026-11-16 |
 | [`better-auth/skills`](https://github.com/better-auth/skills) | 6 | 2026-09-01 | 2026-09-01 |
 | [`addyosmani/agent-skills`](https://github.com/addyosmani/agent-skills) | 5 | 2026-11-16 | 2026-11-18 |
 | [`vercel-labs/agent-skills`](https://github.com/vercel-labs/agent-skills) | 3 | 2026-11-09 | 2026-11-20 |
-| [`anthropics/claude-plugins-official`](https://github.com/anthropics/claude-plugins-official) | 2 | 2026-04-23 | 2026-09-21 |
+| [`anthropics/claude-plugins-official`](https://github.com/anthropics/claude-plugins-official) | 2 | 2026-04-23 | 2026-12-16 |
 | [`hookdeck/webhook-skills`](https://github.com/hookdeck/webhook-skills) | 2 | 2026-11-13 | 2026-11-13 |
 | [`supabase/agent-skills`](https://github.com/supabase/agent-skills) | 2 | 2026-10-02 | 2026-10-02 |
 | [`trailofbits/skills`](https://github.com/trailofbits/skills) | 2 | 2026-10-23 | 2026-11-04 |
@@ -66,7 +66,7 @@ One row per upstream GitHub repo. Expand a pack below for a short summary — fu
 | [`blader/humanizer`](https://github.com/blader/humanizer) | 1 | 2026-11-19 | 2026-11-19 |
 | [`BONCOM/bcc-bon-solutions-skills`](https://github.com/BONCOM/bcc-bon-solutions-skills) | 1 | 2026-11-18 | 2026-11-18 |
 | [`currents-dev/playwright-best-practices-skill`](https://github.com/currents-dev/playwright-best-practices-skill) | 1 | 2026-11-08 | 2026-11-08 |
-| [`fastapi/fastapi`](https://github.com/fastapi/fastapi) | 1 | 2026-12-14 | 2026-12-15 |
+| [`fastapi/fastapi`](https://github.com/fastapi/fastapi) | 1 | 2026-12-17 | 2026-12-17 |
 | [`firebase/agent-skills`](https://github.com/firebase/agent-skills) | 1 | 2026-11-03 | 2026-11-03 |
 | [`JuliusBrussee/caveman`](https://github.com/JuliusBrussee/caveman) | 1 | 2026-10-06 | 2026-10-08 |
 | [`mattpocock/skills`](https://github.com/mattpocock/skills) | 1 | 2026-10-06 | 2026-10-08 |
@@ -76,15 +76,15 @@ One row per upstream GitHub repo. Expand a pack below for a short summary — fu
 | [`paulnsorensen/skillz-that-grillz`](https://github.com/paulnsorensen/skillz-that-grillz) | 1 | 2026-09-28 | 2026-09-29 |
 | [`vercel-labs/skills`](https://github.com/vercel-labs/skills) | 1 | 2026-12-15 | 2026-12-15 |
 | [`wshobson/agents`](https://github.com/wshobson/agents) | 1 | 2026-10-30 | 2026-11-05 |
-| [`emilkowalski/skills`](https://github.com/emilkowalski/skills) | 3 | 2026-11-13 | 2026-11-15 |
+| [`emilkowalski/skills`](https://github.com/emilkowalski/skills) | 3 | 2026-12-16 | 2026-12-17 |
 | [`addyosmani/web-quality-skills`](https://github.com/addyosmani/web-quality-skills) | 1 | 2026-08-24 | 2026-08-24 |
 | [`GoogleChrome/modern-web-guidance`](https://github.com/GoogleChrome/modern-web-guidance) | 1 | 2026-12-14 | 2026-12-14 |
-| [`gamedev-skills/awesome-gamedev-agent-skills`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | 3 | 2026-12-14 | 2026-12-14 |
+| [`gamedev-skills/awesome-gamedev-agent-skills`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | 3 | 2026-12-16 | 2026-12-16 |
 | [`jakubkrehel/make-interfaces-feel-better`](https://github.com/jakubkrehel/make-interfaces-feel-better) | 1 | 2026-11-18 | 2026-11-18 |
 | [`ayghri/i-have-adhd`](https://github.com/ayghri/i-have-adhd) | 1 | 2026-10-19 | 2026-12-10 |
 | [`nicobailon/visual-explainer`](https://github.com/nicobailon/visual-explainer) | 1 | 2026-11-25 | 2026-11-25 |
 | [`tt-a1i/archify`](https://github.com/tt-a1i/archify) | 1 | 2026-12-06 | 2026-12-14 |
-| [`KnowifyLab/Understand-Anything`](https://github.com/KnowifyLab/Understand-Anything) | 1 | 2026-12-15 | 2026-12-15 |
+| [`KnowifyLab/Understand-Anything`](https://github.com/KnowifyLab/Understand-Anything) | 1 | 2026-12-17 | 2026-12-17 |
 
 ### Skill inventory
 
@@ -94,7 +94,7 @@ One row per upstream GitHub repo. Expand a pack below for a short summary — fu
 - [`understand`](skills/development/understand.md) from [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything).
 
 <details>
-<summary><a href="https://github.com/AgriciDaniel/claude-seo"><strong>AgriciDaniel/claude-seo</strong></a> · <strong>31</strong> skills · skills updated <code>2026-12-15</code> · repo <code>2026-12-15</code></summary>
+<summary><a href="https://github.com/AgriciDaniel/claude-seo"><strong>AgriciDaniel/claude-seo</strong></a> · <strong>31</strong> skills · skills updated <code>2026-12-16</code> · repo <code>2026-12-16</code></summary>
 
 Claude SEO suite for audits, content, technical SEO, local/maps, schema, sitemaps, AI-search (GEO), and vendor extensions.
 
@@ -120,7 +120,7 @@ End-to-end agentic engineering process: design → plan → TDD → implement �
 </details>
 
 <details>
-<summary><a href="https://github.com/google/skills"><strong>google/skills</strong></a> · <strong>10</strong> skills · skills updated <code>2026-12-14</code> · repo <code>2026-12-15</code></summary>
+<summary><a href="https://github.com/google/skills"><strong>google/skills</strong></a> · <strong>10</strong> skills · skills updated <code>2026-12-15</code> · repo <code>2026-12-17</code></summary>
 
 Google Cloud product skills for common Boncom cloud work.
 
@@ -175,7 +175,7 @@ Vercel engineering guidance for React/Next UI quality and performance.
 </details>
 
 <details>
-<summary><a href="https://github.com/anthropics/claude-plugins-official"><strong>anthropics/claude-plugins-official</strong></a> · <strong>2</strong> skills · skills updated <code>2026-04-23</code> · repo <code>2026-09-21</code></summary>
+<summary><a href="https://github.com/anthropics/claude-plugins-official"><strong>anthropics/claude-plugins-official</strong></a> · <strong>2</strong> skills · skills updated <code>2026-04-23</code> · repo <code>2026-12-16</code></summary>
 
 Official Claude Code plugins (not normal SKILL.md installs).
 
@@ -263,7 +263,7 @@ Deep Playwright test design and maintenance.
 </details>
 
 <details>
-<summary><a href="https://github.com/fastapi/fastapi"><strong>fastapi/fastapi</strong></a> · <strong>1</strong> skill · skills updated <code>2026-12-14</code> · repo <code>2026-12-15</code></summary>
+<summary><a href="https://github.com/fastapi/fastapi"><strong>fastapi/fastapi</strong></a> · <strong>1</strong> skill · skills updated <code>2026-12-17</code> · repo <code>2026-12-17</code></summary>
 
 Current FastAPI conventions for APIs and review.
 
@@ -375,7 +375,7 @@ Python/pytest testing patterns.
 </details>
 
 <details>
-<summary><a href="https://github.com/emilkowalski/skills"><strong>emilkowalski/skills</strong></a> · <strong>3</strong> skills · skills updated <code>2026-11-13</code> · repo <code>2026-11-15</code></summary>
+<summary><a href="https://github.com/emilkowalski/skills"><strong>emilkowalski/skills</strong></a> · <strong>3</strong> skills · skills updated <code>2026-12-16</code> · repo <code>2026-12-17</code></summary>
 
 Specialized workflows for UI stress tests, phone browser behavior, and animation profiling.
 
@@ -408,7 +408,7 @@ Browser-platform guidance from the Chrome team for native UI patterns and compat
 </details>
 
 <details>
-<summary><a href="https://github.com/gamedev-skills/awesome-gamedev-agent-skills"><strong>gamedev-skills/awesome-gamedev-agent-skills</strong></a> · <strong>3</strong> skills · skills updated <code>2026-12-14</code> · repo <code>2026-12-14</code></summary>
+<summary><a href="https://github.com/gamedev-skills/awesome-gamedev-agent-skills"><strong>gamedev-skills/awesome-gamedev-agent-skills</strong></a> · <strong>3</strong> skills · skills updated <code>2026-12-16</code> · repo <code>2026-12-16</code></summary>
 
 Cross-engine game design guidance for player-facing interface and feedback.
 

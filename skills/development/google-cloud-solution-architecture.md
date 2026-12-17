@@ -2,7 +2,7 @@
 type: Agent Skill
 title: google-cloud-solution-architecture
 description: "Complex, multi-product Google Cloud workloads need this interactive requirement-discovery and architecture process to reach a packaged design recommendation. Route single-service or narrowly-scoped requests to a product-specific or google-cloud-recipe-* skill instead."
-resource: "https://github.com/google/skills/blob/main/skills/cloud/google-cloud-solution-architecture/SKILL.md"
+resource: "https://github.com/google/skills/blob/a971ccc41adbc0dba995820afeaf496b32fb3087/skills/cloud/google-cloud-solution-architecture/SKILL.md"
 tags: [development, installed, google-cloud]
 timestamp: 2026-11-12T00:00:00Z
 category: development
@@ -43,11 +43,11 @@ Instruction-only with reference indexes and an output template. Later use can qu
 
 # Upstream revision
 
-Refreshes the architecture, best-practice, and decision-guide indexes and adds Google publisher metadata. [Verified source at `72f5522`](https://github.com/google/skills/blob/72f55229d7eab28c4b0cfdee983396e6e9e0bc0d/skills/cloud/google-cloud-solution-architecture/SKILL.md).
+Version 1.0.10 refreshes the architecture, best-practice, and decision guides and updates links to Google Cloud documentation. [Verified source at `a971ccc`](https://github.com/google/skills/blob/a971ccc41adbc0dba995820afeaf496b32fb3087/skills/cloud/google-cloud-solution-architecture/SKILL.md).
 
 # Citations
 
-[1] [google-cloud-solution-architecture source](https://github.com/google/skills/blob/main/skills/cloud/google-cloud-solution-architecture/SKILL.md)
+[1] [google-cloud-solution-architecture source](https://github.com/google/skills/blob/a971ccc41adbc0dba995820afeaf496b32fb3087/skills/cloud/google-cloud-solution-architecture/SKILL.md)
 
 # Related
 
