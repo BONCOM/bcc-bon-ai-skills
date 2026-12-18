@@ -2,7 +2,7 @@
 type: Agent Skill
 title: understand
 description: "Map a codebase into a searchable knowledge graph and explore its structure in a local dashboard."
-resource: "https://github.com/KnowifyLab/Understand-Anything/blob/466f3e9bbb6355dc66330541c0924bce1665265a/understand-anything-plugin/skills/understand/SKILL.md"
+resource: "https://github.com/KnowifyLab/Understand-Anything/blob/de4f1c1d7c726d721026dc7bbdd189a8e2d4fa2f/understand-anything-plugin/skills/understand/SKILL.md"
 tags: [development, installed]
 timestamp: 2026-12-14T02:42:20Z
 category: development
@@ -54,10 +54,10 @@ done
 
 # Upstream revision
 
-Version 2.10.7 adds a shared local graph query command, prepares batches with reusable workers, and improves parser coverage and incremental relationship recovery. The core, skill runtime, and dashboard were rebuilt. [Verified source at `466f3e9`](https://github.com/KnowifyLab/Understand-Anything/blob/466f3e9bbb6355dc66330541c0924bce1665265a/understand-anything-plugin/skills/understand/SKILL.md).
+Version 2.10.7 adds a shared local graph query command, prepares batches with reusable workers, and improves parser coverage and incremental relationship recovery. The current dashboard adds team notes when Understand Anything Cloud enables them. The local dashboard was rebuilt from the pinned lockfile. [Verified source at `de4f1c1`](https://github.com/KnowifyLab/Understand-Anything/blob/de4f1c1d7c726d721026dc7bbdd189a8e2d4fa2f/understand-anything-plugin/skills/understand/SKILL.md).
 
 # Sources
 
-[Installed source at `466f3e9`](https://github.com/KnowifyLab/Understand-Anything/blob/466f3e9bbb6355dc66330541c0924bce1665265a/understand-anything-plugin/skills/understand/SKILL.md)
+[Installed source at `de4f1c1`](https://github.com/KnowifyLab/Understand-Anything/blob/de4f1c1d7c726d721026dc7bbdd189a8e2d4fa2f/understand-anything-plugin/skills/understand/SKILL.md)
 
 [Repository transfer](https://github.com/KnowifyLab/Understand-Anything/commit/9de7fe23a3dd1a4ddd645f7f0d654cefb9004cd9)

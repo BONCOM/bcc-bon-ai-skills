@@ -19,7 +19,7 @@ timestamp: 2026-12-13T19:44:35-07:00
 
 **Maintained by [Rishi Ramesh](https://github.com/rrishi0309)**
 
-`Last updated: 2026-12-17`
+`Last updated: 2026-12-18`
 
 </div>
 
@@ -53,13 +53,13 @@ One row per upstream GitHub repo. Expand a pack below for a short summary — fu
 |---|---:|---|---|
 | [`AgriciDaniel/claude-seo`](https://github.com/AgriciDaniel/claude-seo) | 31 | 2026-12-16 | 2026-12-16 |
 | [`obra/superpowers`](https://github.com/obra/superpowers) | 14 | 2026-11-03 | 2026-11-03 |
-| [`google/skills`](https://github.com/google/skills) | 10 | 2026-12-15 | 2026-12-17 |
+| [`google/skills`](https://github.com/google/skills) | 10 | 2026-12-15 | 2026-12-18 |
 | [`anthropics/skills`](https://github.com/anthropics/skills) | 7 | 2026-11-16 | 2026-11-16 |
 | [`better-auth/skills`](https://github.com/better-auth/skills) | 6 | 2026-09-01 | 2026-09-01 |
 | [`addyosmani/agent-skills`](https://github.com/addyosmani/agent-skills) | 5 | 2026-11-16 | 2026-11-18 |
 | [`vercel-labs/agent-skills`](https://github.com/vercel-labs/agent-skills) | 3 | 2026-11-09 | 2026-11-20 |
 | [`anthropics/claude-plugins-official`](https://github.com/anthropics/claude-plugins-official) | 2 | 2026-04-23 | 2026-12-16 |
-| [`hookdeck/webhook-skills`](https://github.com/hookdeck/webhook-skills) | 2 | 2026-11-13 | 2026-11-13 |
+| [`hookdeck/webhook-skills`](https://github.com/hookdeck/webhook-skills) | 2 | 2026-11-13 | 2026-12-18 |
 | [`supabase/agent-skills`](https://github.com/supabase/agent-skills) | 2 | 2026-10-02 | 2026-10-02 |
 | [`trailofbits/skills`](https://github.com/trailofbits/skills) | 2 | 2026-10-23 | 2026-11-04 |
 | [`antfu/skills`](https://github.com/antfu/skills) | 1 | 2026-09-28 | 2026-09-30 |
@@ -80,11 +80,11 @@ One row per upstream GitHub repo. Expand a pack below for a short summary — fu
 | [`addyosmani/web-quality-skills`](https://github.com/addyosmani/web-quality-skills) | 1 | 2026-08-24 | 2026-08-24 |
 | [`GoogleChrome/modern-web-guidance`](https://github.com/GoogleChrome/modern-web-guidance) | 1 | 2026-12-14 | 2026-12-14 |
 | [`gamedev-skills/awesome-gamedev-agent-skills`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | 3 | 2026-12-16 | 2026-12-16 |
-| [`jakubkrehel/make-interfaces-feel-better`](https://github.com/jakubkrehel/make-interfaces-feel-better) | 1 | 2026-11-18 | 2026-11-18 |
+| [`jakubkrehel/make-interfaces-feel-better`](https://github.com/jakubkrehel/make-interfaces-feel-better) | 1 | 2026-12-18 | 2026-12-18 |
 | [`ayghri/i-have-adhd`](https://github.com/ayghri/i-have-adhd) | 1 | 2026-10-19 | 2026-12-10 |
 | [`nicobailon/visual-explainer`](https://github.com/nicobailon/visual-explainer) | 1 | 2026-11-25 | 2026-11-25 |
 | [`tt-a1i/archify`](https://github.com/tt-a1i/archify) | 1 | 2026-12-06 | 2026-12-14 |
-| [`KnowifyLab/Understand-Anything`](https://github.com/KnowifyLab/Understand-Anything) | 1 | 2026-12-17 | 2026-12-17 |
+| [`KnowifyLab/Understand-Anything`](https://github.com/KnowifyLab/Understand-Anything) | 1 | 2026-12-17 | 2026-12-18 |
 
 ### Skill inventory
 
@@ -120,7 +120,7 @@ End-to-end agentic engineering process: design → plan → TDD → implement �
 </details>
 
 <details>
-<summary><a href="https://github.com/google/skills"><strong>google/skills</strong></a> · <strong>10</strong> skills · skills updated <code>2026-12-15</code> · repo <code>2026-12-17</code></summary>
+<summary><a href="https://github.com/google/skills"><strong>google/skills</strong></a> · <strong>10</strong> skills · skills updated <code>2026-12-15</code> · repo <code>2026-12-18</code></summary>
 
 Google Cloud product skills for common Boncom cloud work.
 
@@ -186,7 +186,7 @@ Official Claude Code plugins (not normal SKILL.md installs).
 </details>
 
 <details>
-<summary><a href="https://github.com/hookdeck/webhook-skills"><strong>hookdeck/webhook-skills</strong></a> · <strong>2</strong> skills · skills updated <code>2026-11-13</code> · repo <code>2026-11-13</code></summary>
+<summary><a href="https://github.com/hookdeck/webhook-skills"><strong>hookdeck/webhook-skills</strong></a> · <strong>2</strong> skills · skills updated <code>2026-11-13</code> · repo <code>2026-12-18</code></summary>
 
 Webhook receiver patterns and Stripe-specific handlers.
 
@@ -419,11 +419,11 @@ Cross-engine game design guidance for player-facing interface and feedback.
 </details>
 
 <details>
-<summary><a href="https://github.com/jakubkrehel/make-interfaces-feel-better"><strong>jakubkrehel/make-interfaces-feel-better</strong></a> · <strong>1</strong> skill · skills updated <code>2026-11-18</code> · repo <code>2026-11-18</code></summary>
+<summary><a href="https://github.com/jakubkrehel/make-interfaces-feel-better"><strong>jakubkrehel/make-interfaces-feel-better</strong></a> · <strong>1</strong> skill · skills updated <code>2026-12-18</code> · repo <code>2026-12-18</code></summary>
 
 A focused finish pass for typography, icons, controls, and interaction states.
 
-**Covers:** optical alignment, icon alignment, button hit areas, shadows, and meaningfully restrained motion
+**Covers:** control states, async feedback, motion and reduced motion, typography, icons, surfaces, and quick or full reviews
 
 **Installed:** `make-interfaces-feel-better`
 

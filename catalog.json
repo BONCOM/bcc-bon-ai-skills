@@ -465,7 +465,7 @@
   {
     "name": "make-interfaces-feel-better",
     "category": "development",
-    "description": "Polish a rendered interface by checking optical alignment, icon weights, button hit areas, type wrapping, layered surfaces, and hover, focus, pressed, loading, and empty states.",
+    "description": "Polish an existing interface by checking control states, feedback, motion, typography, icons, and surfaces.",
     "available_in": [
       "Claude Code",
       "Gemini CLI",
@@ -473,7 +473,7 @@
       "Antigravity"
     ],
     "path": "skills/development/make-interfaces-feel-better.md",
-    "resource": "https://github.com/jakubkrehel/make-interfaces-feel-better/blob/6d9f2f1df10e8ce2ae1708598a73b0506fb98794/skills/make-interfaces-feel-better/SKILL.md"
+    "resource": "https://github.com/jakubkrehel/make-interfaces-feel-better/blob/2a1d3affe5ba207b68e084feef52b3254e9f7485/skills/make-interfaces-feel-better/SKILL.md"
   },
   {
     "name": "mcp-builder",
@@ -743,7 +743,7 @@
       "Antigravity"
     ],
     "path": "skills/development/understand.md",
-    "resource": "https://github.com/KnowifyLab/Understand-Anything/blob/466f3e9bbb6355dc66330541c0924bce1665265a/understand-anything-plugin/skills/understand/SKILL.md"
+    "resource": "https://github.com/KnowifyLab/Understand-Anything/blob/de4f1c1d7c726d721026dc7bbdd189a8e2d4fa2f/understand-anything-plugin/skills/understand/SKILL.md"
   },
   {
     "name": "vercel-composition-patterns",

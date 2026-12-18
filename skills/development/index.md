@@ -34,7 +34,7 @@
 * [animation-performance](./animation-performance.md) - Diagnose dropped frames in transitions, overlays, or gameplay effects.
 * [accessibility](./accessibility.md) - Audit rendered UI for WCAG 2.2 issues with Lighthouse or axe, an accessibility-tree snapshot, and a keyboard walkthrough.
 * [modern-web-guidance](./modern-web-guidance.md) - Look up browser support and fallbacks for layouts, typography, forms, rating controls, tooltips, and skeletons.
-* [make-interfaces-feel-better](./make-interfaces-feel-better.md) - Polish a rendered interface by checking optical alignment, icon weights, button hit areas, type wrapping, layered surfaces, and hover, focus, pressed, loading, and empty states..
+* [make-interfaces-feel-better](./make-interfaces-feel-better.md) - Polish an existing interface by checking control states, feedback, motion, typography, icons, and surfaces.
 * [frontend-design](./frontend-design.md) - New interfaces that need a visual direction, and existing ones that feel generic, are the target. The skill grounds typography, palette, layout, motion, and cop
 * [frontend-design-review](./frontend-design-review.md) - PR/design reviews, accessibility audits, and design-system compliance checks for existing UI, or creating distinctive new interfaces — three-pillar quality fram
 * [vercel-react-best-practices](./vercel-react-best-practices.md) - React and Next.js work should consult these rules when render cost, bundle size, data fetching, or server/client boundaries matter. The 70 installed rules prior

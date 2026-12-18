@@ -1,5 +1,17 @@
 # Catalog Update Log
 
+## 2026-12-18
+
+Checked 110 approved entries across 33 upstream repositories, including all 31 SEO entries and 16 app-managed entries. Verified files and links at all 406 catalogued app paths. Every approved entry was already installed.
+
+- [`make-interfaces-feel-better`](/skills/development/make-interfaces-feel-better.md) adds guides for control states, async feedback, and symptom-based reviews. The update includes revised motion guidance for frequent interactions and reduced motion. [Verified source](https://github.com/jakubkrehel/make-interfaces-feel-better/blob/2a1d3affe5ba207b68e084feef52b3254e9f7485/skills/make-interfaces-feel-better/SKILL.md).
+- [`understand`](/skills/development/understand.md) adds team notes in cloud-configured dashboards. The local dashboard was rebuilt with the 2.10.7 lockfile and passed its 206 dashboard tests. [Upstream changes](https://github.com/KnowifyLab/Understand-Anything/compare/466f3e9bbb6355dc66330541c0924bce1665265a...de4f1c1d7c726d721026dc7bbdd189a8e2d4fa2f).
+
+**Flagged for review**
+
+- Google adds [`artifact-registry-troubleshooting`](https://github.com/google/skills/blob/60948ba761a0047bf5b5dd1bb81da830e584422b/skills/cloud/artifact-registry-troubleshooting/SKILL.md) for diagnosing registry access, remote repositories, and cleanup policies, and [`assuredworkloads-violation-assessor`](https://github.com/google/skills/blob/1e8630bf5fe8696d46c786df52b66ad46bb7220c/skills/cloud/assuredworkloads-violation-assessor/SKILL.md) for read-only compliance triage. Both ship Python helpers.
+- Hookdeck adds [`ampost-webhooks`](https://github.com/hookdeck/webhook-skills/blob/582ac5971d3dd4aef60b1749019e4f073f62ed39/skills/ampost-webhooks/SKILL.md) for verifying Ampost webhook signatures, with examples for Express, FastAPI, and Next.js.
+
 ## 2026-12-17
 
 Checked 110 approved entries across 33 upstream repositories, including all 31 SEO entries and 16 app-managed entries. Updated 10 standalone entries and verified the installed files and links at all 406 catalogued app paths. Every approved entry was already installed.
