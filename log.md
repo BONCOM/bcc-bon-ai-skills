@@ -1,5 +1,19 @@
 # Catalog Update Log
 
+## 2026-12-21
+
+Checked 110 approved entries across 33 upstream repositories, including 31 SEO entries and 16 app-managed entries. Updated six standalone entries and verified files and discovery paths for all 406 catalogued app locations. Every approved entry was already installed.
+
+- [`archify`](/skills/development/archify.md) 3.4.0 adds repository-backed drafting sessions, Kotlin code analysis, and Excalidraw export. The bundled CLI validated and rendered the upstream architecture example. [Verified source](https://github.com/tt-a1i/archify/blob/ad52098b526890ccdf8e7a535795ebea145f419e/archify/SKILL.md).
+- [`understand`](/skills/development/understand.md) 2.10.8 adds verified checkpoint resumption, improves Ruby, C#, and TypeScript dependency resolution, and speeds up containment navigation in the dashboard. The core, skill runtime, and dashboard were rebuilt from the pinned lockfile. The staged core, dashboard, and focused incremental suites passed 1,704 tests. [Verified source](https://github.com/KnowifyLab/Understand-Anything/blob/3fcd42f741650d8851f74d4b83cf9962a8d50e67/understand-anything-plugin/skills/understand/SKILL.md).
+- [`ci-cd-and-automation`](/skills/development/ci-cd-and-automation.md) adds guidance on provisioning gitignored test fixtures and generated data before CI and worktree quality gates run. [Verified source](https://github.com/addyosmani/agent-skills/blob/deeae49a1f83a8082a692c16ba62687f32e9d3bd/skills/ci-cd-and-automation/SKILL.md).
+- [`security-and-hardening`](/skills/development/security-and-hardening.md) adds request field allowlists, proxy-aware Express rate limiting, and canonical allowed roots for safe deletion. [Verified source](https://github.com/addyosmani/agent-skills/blob/45fa0dce6a1db104b1f6ad9b1616f73f012c9362/skills/security-and-hardening/SKILL.md).
+- [`find-skills`](/skills/development/find-skills.md) treats search results as untrusted metadata, adds source and audit checks, and asks for confirmation before installation. The installed copy retains the local `npx skills check` entry. [Verified source](https://github.com/vercel-labs/skills/blob/e9ba77b1deffb02d64a342e2d1e9597da813c8c2/skills/find-skills/SKILL.md).
+- [`humanizer`](/skills/writing/humanizer.md) 5.0.2 refreshes the editing examples and tightens guidance on preserving factual details, register, and the author’s voice. [Verified source](https://github.com/blader/humanizer/blob/0c6cec54e991838dec02f94cb796f219489ecaab/SKILL.md).
+- Claude Code confirmed that its cached [`skill-creator`](/skills/development/skill-creator.md) matches the current official marketplace snapshot. The package files and manifest match the previously recorded revision. [Verified source](https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/skill-creator).
+- [`gh`](/skills/development/gh.md) remains retired on the upstream repository’s default branch, `dist`. The installed files match the historical source. [Current upstream snapshot](https://github.com/paulnsorensen/skillz-that-grillz/tree/4c155e451fe5183822a484d9a203c25c8f7cfe3d).
+- Google renamed the previously flagged `ios-app-growth-developer` to `google-ads-ios-app-promotion-developer`. Its references and scripts are unchanged in the rename. [Upstream change](https://github.com/google/skills/commit/b60d7c7355ec16a93766b7f66c6bbc104b62f859).
+
 ## 2026-12-18
 
 Checked 110 approved entries across 33 upstream repositories, including all 31 SEO entries and 16 app-managed entries. Verified files and links at all 406 catalogued app paths. Every approved entry was already installed.

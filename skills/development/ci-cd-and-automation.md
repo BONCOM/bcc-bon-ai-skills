@@ -2,7 +2,7 @@
 type: Agent Skill
 title: ci-cd-and-automation
 description: "Choose this for CI pipelines, quality gates, test jobs, and deployment workflows. It orders static checks, tests, builds, and releases so failures are caught early, while keeping deployment steps explicit and reviewable."
-resource: "https://github.com/addyosmani/agent-skills/blob/main/skills/ci-cd-and-automation/SKILL.md"
+resource: "https://github.com/addyosmani/agent-skills/blob/deeae49a1f83a8082a692c16ba62687f32e9d3bd/skills/ci-cd-and-automation/SKILL.md"
 tags: [development, installed, development-quality]
 timestamp: 2026-11-20T00:00:00Z
 category: development
@@ -41,9 +41,13 @@ Instruction-only; no bundled executable scripts. Generated workflow examples may
 `npx -y skills@1.5.18 add addyosmani/agent-skills --skill ci-cd-and-automation -g -a claude-code -y --copy`
 ```
 
+# Upstream revision
+
+Adds guidance on provisioning gitignored test fixtures and generated data before CI and worktree quality gates run. [Verified source at `deeae49`](https://github.com/addyosmani/agent-skills/blob/deeae49a1f83a8082a692c16ba62687f32e9d3bd/skills/ci-cd-and-automation/SKILL.md).
+
 # Citations
 
-[1] [ci-cd-and-automation source](https://github.com/addyosmani/agent-skills/blob/main/skills/ci-cd-and-automation/SKILL.md)
+[1] [ci-cd-and-automation source](https://github.com/addyosmani/agent-skills/blob/deeae49a1f83a8082a692c16ba62687f32e9d3bd/skills/ci-cd-and-automation/SKILL.md)
 
 # Related
 

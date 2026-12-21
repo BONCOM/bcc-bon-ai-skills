@@ -2,13 +2,13 @@
 type: Agent Skill
 title: humanizer
 description: "Rewrite prose in the author’s voice while preserving claims, quotations, details, and uncertainty."
-resource: "https://github.com/blader/humanizer/blob/main/SKILL.md"
+resource: "https://github.com/blader/humanizer/blob/0c6cec54e991838dec02f94cb796f219489ecaab/SKILL.md"
 tags: [writing, installed]
 timestamp: 2026-11-20T00:00:00Z
 category: writing
 license: MIT
 available_in: Cursor, Claude Code, Codex and Antigravity
-upstream_version: "5.0.0"
+upstream_version: "5.0.2"
 ---
 
 Rewrite prose in the author’s voice while preserving claims, quotations, details, and uncertainty.
@@ -47,8 +47,8 @@ npx -y skills@1.5.18 add blader/humanizer --skill humanizer -g -a claude-code -y
 
 # Upstream revision
 
-Version 5.0.0 makes the finished rewrite the default response, groups 26 editing patterns, and gives more weight to the author’s voice and factual meaning. [Verified source at `a7d8ee0`](https://github.com/blader/humanizer/blob/a7d8ee075f06e624024beac0d4485b179a5e16ab/SKILL.md).
+Version 5.0.2 refreshes the editing examples and tightens guidance on preserving factual details, register, and the author’s voice. [Verified source at `0c6cec5`](https://github.com/blader/humanizer/blob/0c6cec54e991838dec02f94cb796f219489ecaab/SKILL.md).
 
 # Citations
 
-[1] [humanizer source](https://github.com/blader/humanizer/blob/main/SKILL.md)
+[1] [humanizer source](https://github.com/blader/humanizer/blob/0c6cec54e991838dec02f94cb796f219489ecaab/SKILL.md)

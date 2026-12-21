@@ -2,7 +2,7 @@
 type: Agent Skill
 title: find-skills
 description: "Find installable agent skills on skills.sh when the user asks for one. Review source reputation and install counts before suggesting install commands."
-resource: "https://github.com/vercel-labs/skills/blob/48f4d097ff5bf9692d28d728c345356aecf85c25/skills/find-skills/SKILL.md"
+resource: "https://github.com/vercel-labs/skills/blob/e9ba77b1deffb02d64a342e2d1e9597da813c8c2/skills/find-skills/SKILL.md"
 tags: [development, installed, workflow]
 timestamp: 2026-07-16T00:00:00Z
 category: development
@@ -49,8 +49,8 @@ npx -y skills@1.5.18 add vercel-labs/skills --skill find-skills -g -a claude-cod
 
 # Upstream revision
 
-Narrows discovery to explicit requests about installable skills. The installed copy retains the local `npx skills check` entry. [Verified source at `48f4d09`](https://github.com/vercel-labs/skills/blob/48f4d097ff5bf9692d28d728c345356aecf85c25/skills/find-skills/SKILL.md).
+Treats search results as untrusted metadata, adds source and audit checks, and asks for confirmation before installation. The installed copy retains the local `npx skills check` entry. [Verified source at `e9ba77b`](https://github.com/vercel-labs/skills/blob/e9ba77b1deffb02d64a342e2d1e9597da813c8c2/skills/find-skills/SKILL.md).
 
 # Citations
 
-[1] [find-skills source](https://github.com/vercel-labs/skills/blob/48f4d097ff5bf9692d28d728c345356aecf85c25/skills/find-skills/SKILL.md)
+[1] [find-skills source](https://github.com/vercel-labs/skills/blob/e9ba77b1deffb02d64a342e2d1e9597da813c8c2/skills/find-skills/SKILL.md)

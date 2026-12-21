@@ -2,7 +2,7 @@
 type: Agent Skill
 title: skill-creator
 description: "Skill authoring and evaluation in Claude Code are the purpose of this plugin. It can create or revise a skill, design realistic trigger and output evaluations, compare controlled runs, inspect benchmark variance, improve the description, and package the result."
-resource: "https://github.com/anthropics/claude-plugins-official/tree/03ee161f621d745fa84a4b88e935cebdbf446fd3/plugins/skill-creator"
+resource: "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/skill-creator"
 tags: [development, installed, skill-development]
 timestamp: 2026-07-16T00:00:00Z
 category: development
@@ -41,11 +41,11 @@ Bundles eight Python scripts, three evaluator-agent prompts, an HTML review UI, 
 
 # Upstream revision
 
-Claude Code refreshed the plugin to the current official marketplace snapshot. The package files and manifest match the previously verified package. [Verified source at `03ee161`](https://github.com/anthropics/claude-plugins-official/tree/03ee161f621d745fa84a4b88e935cebdbf446fd3/plugins/skill-creator).
+Claude Code confirmed the cached package matches the current official marketplace snapshot. The package files and manifest match the previously recorded revision. [Verified source at `c9308d8`](https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/skill-creator).
 
 # Citations
 
-[1] [skill-creator source](https://github.com/anthropics/claude-plugins-official/tree/03ee161f621d745fa84a4b88e935cebdbf446fd3/plugins/skill-creator)
+[1] [skill-creator source](https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/skill-creator)
 
 # Related
 

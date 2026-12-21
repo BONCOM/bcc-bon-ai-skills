@@ -60,7 +60,7 @@
       "Antigravity"
     ],
     "path": "skills/development/archify.md",
-    "resource": "https://github.com/tt-a1i/archify/blob/main/archify/SKILL.md"
+    "resource": "https://github.com/tt-a1i/archify/blob/ad52098b526890ccdf8e7a535795ebea145f419e/archify/SKILL.md"
   },
   {
     "name": "better-auth-best-practices",
@@ -138,7 +138,7 @@
       "Antigravity"
     ],
     "path": "skills/development/ci-cd-and-automation.md",
-    "resource": "https://github.com/addyosmani/agent-skills/blob/main/skills/ci-cd-and-automation/SKILL.md"
+    "resource": "https://github.com/addyosmani/agent-skills/blob/deeae49a1f83a8082a692c16ba62687f32e9d3bd/skills/ci-cd-and-automation/SKILL.md"
   },
   {
     "name": "claude-api",
@@ -265,7 +265,7 @@
       "Antigravity"
     ],
     "path": "skills/development/find-skills.md",
-    "resource": "https://github.com/vercel-labs/skills/blob/48f4d097ff5bf9692d28d728c345356aecf85c25/skills/find-skills/SKILL.md"
+    "resource": "https://github.com/vercel-labs/skills/blob/e9ba77b1deffb02d64a342e2d1e9597da813c8c2/skills/find-skills/SKILL.md"
   },
   {
     "name": "firebase-firestore",
@@ -655,7 +655,7 @@
       "Antigravity"
     ],
     "path": "skills/development/security-and-hardening.md",
-    "resource": "https://github.com/addyosmani/agent-skills/blob/main/skills/security-and-hardening/SKILL.md"
+    "resource": "https://github.com/addyosmani/agent-skills/blob/45fa0dce6a1db104b1f6ad9b1616f73f012c9362/skills/security-and-hardening/SKILL.md"
   },
   {
     "name": "skill-creator",
@@ -665,7 +665,7 @@
       "Claude Code"
     ],
     "path": "skills/development/skill-creator.md",
-    "resource": "https://github.com/anthropics/claude-plugins-official/tree/03ee161f621d745fa84a4b88e935cebdbf446fd3/plugins/skill-creator"
+    "resource": "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/skill-creator"
   },
   {
     "name": "stripe-webhooks",
@@ -743,7 +743,7 @@
       "Antigravity"
     ],
     "path": "skills/development/understand.md",
-    "resource": "https://github.com/KnowifyLab/Understand-Anything/blob/de4f1c1d7c726d721026dc7bbdd189a8e2d4fa2f/understand-anything-plugin/skills/understand/SKILL.md"
+    "resource": "https://github.com/KnowifyLab/Understand-Anything/blob/3fcd42f741650d8851f74d4b83cf9962a8d50e67/understand-anything-plugin/skills/understand/SKILL.md"
   },
   {
     "name": "vercel-composition-patterns",
@@ -1404,6 +1404,6 @@
       "Antigravity"
     ],
     "path": "skills/writing/humanizer.md",
-    "resource": "https://github.com/blader/humanizer/blob/main/SKILL.md"
+    "resource": "https://github.com/blader/humanizer/blob/0c6cec54e991838dec02f94cb796f219489ecaab/SKILL.md"
   }
 ]

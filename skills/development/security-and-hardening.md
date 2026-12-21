@@ -2,7 +2,7 @@
 type: Agent Skill
 title: security-and-hardening
 description: "Security-sensitive code belongs under this skill when it accepts untrusted input, handles authentication or sessions, stores private data, or calls an external service. The workflow starts with trust boundaries and a short threat model, then applies concrete controls for validation, authorization, s"
-resource: "https://github.com/addyosmani/agent-skills/blob/main/skills/security-and-hardening/SKILL.md"
+resource: "https://github.com/addyosmani/agent-skills/blob/45fa0dce6a1db104b1f6ad9b1616f73f012c9362/skills/security-and-hardening/SKILL.md"
 tags: [development, installed, development-quality]
 timestamp: 2026-11-14T00:00:00Z
 category: development
@@ -43,11 +43,11 @@ Instruction-only; no bundled executable scripts. Its examples mention package-ma
 
 # Upstream revision
 
-Marks the SSRF URL precheck example as incomplete and clarifies when outbound controls are required. [Verified source at `57d90c8`](https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/security-and-hardening/SKILL.md).
+Adds request field allowlists, proxy-aware Express rate limiting, and canonical allowed roots for safe deletion. [Verified source at `45fa0dc`](https://github.com/addyosmani/agent-skills/blob/45fa0dce6a1db104b1f6ad9b1616f73f012c9362/skills/security-and-hardening/SKILL.md).
 
 # Citations
 
-[1] [security-and-hardening source](https://github.com/addyosmani/agent-skills/blob/main/skills/security-and-hardening/SKILL.md)
+[1] [security-and-hardening source](https://github.com/addyosmani/agent-skills/blob/45fa0dce6a1db104b1f6ad9b1616f73f012c9362/skills/security-and-hardening/SKILL.md)
 
 # Related
 

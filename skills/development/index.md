@@ -80,7 +80,7 @@
 
 * [i-have-adhd](./i-have-adhd.md) - Lead with the next action, break multi-step work into short steps, and restate progress when context changes.
 * [understand](./understand.md) - Map a codebase into a searchable knowledge graph and explore its structure in a local dashboard.
-* [find-skills](./find-skills.md) - Find installable agent skills on skills.sh when the user asks for one. Review source reputation and install counts before suggesting install commands.
+* [find-skills](./find-skills.md) - Find installable agent skills on skills.sh when the user asks for one. Review the source and audit status before suggesting an install.
 * [handoff](./handoff.md) - Compact the current conversation into a temp-directory handoff doc for a fresh agent or session (manual invoke)
 * [caveman](./caveman.md) - Ultra-compressed reply style to cut narration tokens while keeping technical facts exact
 

@@ -2,7 +2,7 @@
 type: Agent Skill
 title: archify
 description: "Render and validate interactive architecture, workflow, sequence, and data-flow diagrams."
-resource: "https://github.com/tt-a1i/archify/blob/main/archify/SKILL.md"
+resource: "https://github.com/tt-a1i/archify/blob/ad52098b526890ccdf8e7a535795ebea145f419e/archify/SKILL.md"
 tags: [development, installed]
 timestamp: 2026-12-14T02:42:20Z
 category: development
@@ -39,6 +39,10 @@ if [ ! -e ~/.gemini/config/skills/archify ] && [ ! -L ~/.gemini/config/skills/ar
 fi
 ```
 
+# Upstream revision
+
+Version 3.4.0 adds repository-backed drafting sessions, Kotlin code analysis, and Excalidraw export. The bundled CLI validated and rendered the upstream architecture example. [Verified source at `ad52098`](https://github.com/tt-a1i/archify/blob/ad52098b526890ccdf8e7a535795ebea145f419e/archify/SKILL.md).
+
 # Sources
 
-[Verified upstream revision](https://github.com/tt-a1i/archify/blob/3383334ae2d443457af080e4f611e94c26cf12a6/archify/SKILL.md)
+[Verified upstream revision](https://github.com/tt-a1i/archify/blob/ad52098b526890ccdf8e7a535795ebea145f419e/archify/SKILL.md)
