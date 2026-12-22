@@ -2,7 +2,7 @@
 type: Agent Skill
 title: gemini-api
 description: "Gemini calls on Google Cloud Agent Platform (formerly Vertex AI) should start here: Gen AI SDK usage across languages, multimodal inputs, tools, structured output, embeddings, Live API, media generation, caching, and batch prediction. Prefer this over stale training data for model/SDK details."
-resource: "https://github.com/google/skills/blob/main/skills/cloud/gemini-api/SKILL.md"
+resource: "https://github.com/google/skills/blob/50f46fa074ee77168d1d3ea8b01bc859b33a95be/skills/cloud/gemini-api/SKILL.md"
 tags: [development, installed, google-cloud]
 timestamp: 2026-11-20T00:00:00Z
 category: development
@@ -43,11 +43,11 @@ Instruction and reference Markdown only; requires Google Cloud credentials and A
 
 # Upstream revision
 
-Updates Gemini Enterprise Agent Platform references and expands the Gemini Omni and Live API guidance. [Verified source at `72f5522`](https://github.com/google/skills/blob/72f55229d7eab28c4b0cfdee983396e6e9e0bc0d/skills/cloud/gemini-api/SKILL.md).
+Version 1.0.8 defaults to `gemini-helium` in the quick start and SDK examples. It documents the new model naming convention, supported locations, and thinking settings. [Verified source at `50f46fa`](https://github.com/google/skills/blob/50f46fa074ee77168d1d3ea8b01bc859b33a95be/skills/cloud/gemini-api/SKILL.md).
 
 # Citations
 
-[1] [gemini-api source](https://github.com/google/skills/blob/main/skills/cloud/gemini-api/SKILL.md)
+[1] [gemini-api source](https://github.com/google/skills/blob/50f46fa074ee77168d1d3ea8b01bc859b33a95be/skills/cloud/gemini-api/SKILL.md)
 
 # Related
 

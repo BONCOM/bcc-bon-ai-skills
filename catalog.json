@@ -265,7 +265,7 @@
       "Antigravity"
     ],
     "path": "skills/development/find-skills.md",
-    "resource": "https://github.com/vercel-labs/skills/blob/e9ba77b1deffb02d64a342e2d1e9597da813c8c2/skills/find-skills/SKILL.md"
+    "resource": "https://github.com/vercel-labs/skills/blob/d466dd73a430742e69b57acca1e97a91f72bf5a3/skills/find-skills/SKILL.md"
   },
   {
     "name": "firebase-firestore",
@@ -356,7 +356,7 @@
       "Antigravity"
     ],
     "path": "skills/development/gemini-api.md",
-    "resource": "https://github.com/google/skills/blob/main/skills/cloud/gemini-api/SKILL.md"
+    "resource": "https://github.com/google/skills/blob/50f46fa074ee77168d1d3ea8b01bc859b33a95be/skills/cloud/gemini-api/SKILL.md"
   },
   {
     "name": "gh",

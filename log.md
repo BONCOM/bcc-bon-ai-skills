@@ -1,5 +1,16 @@
 # Catalog Update Log
 
+## 2026-12-22
+
+Checked 110 approved entries across 33 upstream repositories, including 31 SEO and 16 app-managed entries. Updated two standalone skills and verified all 406 catalogued app paths. Every approved entry was already installed. Claude Code and Cursor packages match their marketplace versions. The four retired entries match their recorded historical sources.
+
+- [`find-skills`](/skills/development/find-skills.md) documents how to check for updates and update a named skill, including scope flags and effects on local edits. Upstream now includes the update-check command previously added locally. [Verified source](https://github.com/vercel-labs/skills/blob/d466dd73a430742e69b57acca1e97a91f72bf5a3/skills/find-skills/SKILL.md).
+- [`gemini-api`](/skills/development/gemini-api.md) 1.0.8 defaults to `gemini-helium` in the quick start and SDK examples. It documents the new model naming convention, supported locations, and thinking settings. [Verified source](https://github.com/google/skills/blob/50f46fa074ee77168d1d3ea8b01bc859b33a95be/skills/cloud/gemini-api/SKILL.md).
+
+**Flagged for review**
+
+- Google adds `mldiagnostics-run-analysis` for investigating failed, stalled, or slow ML runs. It reads monitored events and profile reports and can trigger on-demand analysis through authenticated Google Cloud commands. [Upstream skill](https://github.com/google/skills/blob/5c9831b06ea826c0cd84e742f960824878cf9b46/skills/cloud/mldiagnostics-run-analysis/SKILL.md).
+
 ## 2026-12-21
 
 Checked 110 approved entries across 33 upstream repositories, including 31 SEO entries and 16 app-managed entries. Updated six standalone entries and verified files and discovery paths for all 406 catalogued app locations. Every approved entry was already installed.

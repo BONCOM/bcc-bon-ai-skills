@@ -56,7 +56,7 @@
 # Google Cloud
 
 * [bigquery-basics](./bigquery-basics.md) - BigQuery datasets, tables, views, jobs, SQL queries, and basic ingestion belong here. Use it when the work is the BigQuery resource model or `bq`/client-library
-* [gemini-api](./gemini-api.md) - Gemini calls on Google Cloud Agent Platform (formerly Vertex AI) should start here: Gen AI SDK usage across languages, multimodal inputs, tools, structured outp
+* [gemini-api](./gemini-api.md) - Use the Google Gen AI SDK for multimodal inputs, tools, structured output, embeddings, and Live API. The quick start uses `gemini-helium`.
 * [cloud-run-basics](./cloud-run-basics.md) - Cloud Run services, finite jobs, and always-on worker pools each have a different lifecycle, which this skill makes explicit. It explains which resource type fi
 * [firebase-firestore](./firebase-firestore.md) - Any Firestore work should start here, including database discovery, edition selection, schema design, indexes, security rules, and client queries. The skill req
 * [supabase](./supabase.md) - Any Supabase product work should start here: Auth, RLS, Data API grants, Edge Functions, Storage, migrations, CLI, and the Supabase MCP. It requires checking cu
@@ -80,7 +80,7 @@
 
 * [i-have-adhd](./i-have-adhd.md) - Lead with the next action, break multi-step work into short steps, and restate progress when context changes.
 * [understand](./understand.md) - Map a codebase into a searchable knowledge graph and explore its structure in a local dashboard.
-* [find-skills](./find-skills.md) - Find installable agent skills on skills.sh when the user asks for one. Review the source and audit status before suggesting an install.
+* [find-skills](./find-skills.md) - Discover installable skills, verify sources, and check for or apply updates to a named skill.
 * [handoff](./handoff.md) - Compact the current conversation into a temp-directory handoff doc for a fresh agent or session (manual invoke)
 * [caveman](./caveman.md) - Ultra-compressed reply style to cut narration tokens while keeping technical facts exact
 
